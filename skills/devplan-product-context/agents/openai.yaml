@@ -1,0 +1,4 @@
+interface:
+  display_name: "Devplan Product Context"
+  short_description: "Use Devplan as ambient product memory"
+  default_prompt: "Use $devplan-product-context to ground this task in current Devplan product context."
