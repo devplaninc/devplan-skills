@@ -2,3 +2,12 @@ interface:
   display_name: "Plan with Devplan"
   short_description: "Ground plans in current Devplan evidence"
   default_prompt: "Use $plan-with-devplan to create an evidence-backed plan for this work."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "devplan-remote"
+      description: "Devplan product memory. Setup: https://docs.devplan.com/mcp-integration"
+      transport: "streamable_http"
+      url: "https://app.devplan.com/api/v1/mcp"
+policy:
+  allow_implicit_invocation: true

@@ -1,28 +1,46 @@
-# Discovery-readiness gate
+# Ideas-style discovery gate
 
-Use this gate to establish enough product understanding to plan well. It adapts the deprecated Devplan Ideas flow as a conversational heuristic, not a fixed questionnaire or a feature-requirements interview.
+Use this as a conversational readiness check, not a questionnaire. The goal is to understand the problem and intended value well enough to plan—not to collect every possible requirement.
 
 ## Establish readiness
 
-Answer these areas from evidence where possible:
+Answer these areas from available evidence before asking the user:
 
 1. **Problem** — What is broken, missing, costly, or newly possible? What happens if nothing changes?
-2. **Users** — Who experiences it, how often, in what workflow, and how do they handle it today?
+2. **Users** — Who experiences it, how often, where in their workflow, and how do they handle it today?
 3. **Why now** — Which customer, market, operational, technical, or strategic signals make this timely?
-4. **Hypothesis and outcome** — What change is expected for the user or business, and why should this work cause it?
+4. **Hypothesis and outcome** — What should change for the user or business, and why might this work cause it?
 5. **Success and failure** — What observable result should move? What early signal would show the hypothesis is wrong?
-6. **Uncertainty** — Which assumption must be true? Which journey point or qualitative feedback could change the direction?
-7. **Boundaries** — What is already decided, constrained, explored, or explicitly out of scope? What is the smallest valuable version?
+6. **Uncertainty** — Which assumption must be true? Which uncertain journey point or qualitative feedback could change direction?
+7. **Boundaries** — What is already decided, constrained, explored, or out of scope? What is the smallest valuable version?
+
+## Recreate the Ideas-flow interaction
+
+- Open with a short, evidence-informed reflection rather than a blank “tell me more.”
+- Ask one focused question at a time.
+- Prefer questions about the problem, user motivation, value, and uncertainty before feature requirements.
+- Use brief multiple-choice options when they expose a meaningful tradeoff or make an abstract question easier to answer.
+- Explain in one sentence why a question matters when that is not obvious.
+- Do not be reflexively agreeable. Point out when existing evidence weakens the premise, suggests a different user problem, or conflicts with the proposed solution.
+- Keep the conversation bounded. Usually ask two to five questions and stop as soon as another answer would add detail without changing the plan.
+- Allow the user to redirect, skip discovery, or request a provisional plan at any point.
+
+Useful question patterns include:
+
+- “The strongest evidence points to **X**, but the request assumes **Y**. Which problem should this plan optimize for?”
+- “Which outcome matters most: **A**, **B**, or **C**?”
+- “What would we observe in the first two weeks if this hypothesis were wrong?”
+- “What is the smallest version that changes the user’s experience rather than only adding functionality?”
 
 ## Use evidence before questions
 
-Use this order for every area:
+Use this order:
 
-1. Current Devplan evidence across relevant sources.
+1. Current product and customer context from Devplan.
 2. The local artifact or codebase.
 3. The user's answer, only for consequential gaps.
 
-Never convert weak or absent evidence into invented customer demand. Preserve disagreement between sources until it can be resolved.
+Never turn weak or absent evidence into invented customer demand. Preserve disagreement between sources until it can be resolved. Keep internal Devplan terminology and retrieval mechanics out of the conversation.
 
 ## Decide whether to proceed
 
@@ -30,8 +48,8 @@ Proceed when the problem, users, intended outcome, boundaries, success signal, a
 
 If readiness is incomplete:
 
-- ask one question when its answer changes the plan materially;
-- create a provisional plan when assumptions can be made explicit and reversed safely;
+- ask the single question most likely to change the plan;
+- create a provisional plan when assumptions can be explicit and safely reversed;
 - pause when different answers imply different problems, commitments, or strategic directions.
 
-After the gate, translate the findings into the appropriate plan. Do not keep interrogating the user once additional answers would only add detail rather than change the plan.
+Before presenting the plan, briefly synthesize the agreed problem, user, outcome, and important constraint so the transition from discovery to planning feels continuous.

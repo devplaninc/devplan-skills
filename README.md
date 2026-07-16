@@ -23,7 +23,11 @@ Or install one skill:
 npx skills add devplaninc/devplan-skills --skill plan-with-devplan
 ```
 
-A configured and authenticated Devplan product-memory integration is required to retrieve live evidence. Exact tool names vary by agent client, so the skills discover capabilities rather than hard-code one tool surface.
+## Connect Devplan
+
+A configured and authenticated Devplan MCP connection is required to retrieve live product context. Follow the [Devplan MCP integration guide](https://docs.devplan.com/mcp-integration) for current Codex, Claude Code, and API-key setup instructions.
+
+The skills declare the Devplan MCP dependency for clients that support dependency metadata. Exact tool names vary by client, so the workflows discover available capabilities rather than hard-code one tool surface.
 
 ## Use
 
@@ -32,3 +36,14 @@ Use $plan-with-devplan to plan this feature.
 ```
 
 `devplan-product-context` is designed for implicit invocation when product context could materially improve another task. It can also be invoked explicitly.
+
+## Update or remove
+
+```bash
+npx skills update devplan-product-context plan-with-devplan
+npx skills remove devplan-product-context plan-with-devplan
+```
+
+## License
+
+MIT

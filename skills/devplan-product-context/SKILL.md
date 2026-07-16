@@ -1,34 +1,45 @@
 ---
 name: devplan-product-context
-description: Use Devplan as ambient product memory for product, customer, roadmap, project, launch, risk, planning, product-writing, coding, or review work that may depend on current terminology, customer evidence, decisions, cross-tool history, delivery state, acceptance criteria, organizational context, or product intent. Invoke even when the user does not explicitly mention Devplan if local files may not explain why the work matters. Skip generic tasks fully answerable from local evidence.
+description: Automatically use Devplan as ambient product memory for product, customer, roadmap, project, launch, risk, planning, product-writing, coding, or review work that may depend on current evidence, decisions, delivery state, or product intent. Invoke even when the user does not mention Devplan if local context may be insufficient, or whenever a user or skill asks to consult Devplan. Skip generic tasks answerable from local evidence.
 ---
 
 # Devplan Product Context
 
-Use Devplan to improve the user's requested task, not to produce a separate generic report. Treat it as maintained product memory that complements local files and direct user context.
+Use Devplan as an ambient context layer for the user's actual task. Consult it quietly, apply what matters, and produce the answer, plan, review, draft, or implementation the user requested. Do not turn an ordinary request into a report about Devplan.
 
-## Apply the evidence protocol
+## Keep the experience natural
 
-1. Determine which product truth could materially affect the task: terminology, customer demand, prior decisions, planned work, delivery state, acceptance criteria, risks, or recent changes.
+- Think in Devplan's internal model, but speak in the user's language.
+- Do not narrate tool selection, searches, graph traversal, hydration, internal object types, or opaque IDs.
+- Describe what the information means: customer feedback, a prior decision, planned work, delivered changes, a current risk, or missing evidence.
+- Cite readable source names, titles, dates, statuses, and links when evidence matters.
+- Mention Devplan only when the user asks, attribution is useful, or its context materially changed the result.
+- Explain the underlying graph or MCP only when the user asks how Devplan works, is debugging it, or needs the distinction to understand the answer.
+
+## Consult Devplan effectively
+
+1. Identify what current product, customer, planning, delivery, or organizational context could materially affect the task.
 2. Discover the available Devplan capabilities instead of assuming client-specific tool names.
-3. Scope retrieval by the relevant workspace, customer, project, product area, team, vertical, and time window. Do not blend similarly named but distinct contexts.
-4. Retrieve the smallest useful evidence set. Start with focused entity, project, or graph retrieval; use broader synthesis only when focused retrieval is insufficient. Hydrate identifiers before making specific claims when detail lookup is available.
-5. Check source coverage, dates, and freshness. Recent meetings, tickets, discussions, or code may not be indexed yet.
-6. Reconcile Devplan evidence with the artifact being changed. Use local code as implementation truth and Devplan as cross-system evidence of intent, demand, decisions, and observed delivery.
-7. Continue the original task, including only findings that materially affect its answer or result.
+3. Scope the lookup by the relevant workspace, customer, project, product area, team, vertical, and time window. Do not blend similarly named but distinct contexts.
+4. Use the narrowest useful method: focused lookup first, relationship or aggregate analysis when needed, full records and underlying sources for detailed claims, and broad synthesis only when focused retrieval is insufficient.
+5. Follow the evidence far enough to connect the original need, captured or planned work, observed delivery, and what remains uncertain or at risk.
+6. Check dates, source coverage, relationship confidence, and whether recent activity may not be indexed yet.
+7. Reconcile Devplan context with the artifact being changed. Use local code as implementation truth and Devplan for cross-system context about intent, demand, decisions, and observed delivery.
+8. Continue the original task using only context that materially improves it.
 
-## Preserve evidence meaning
+Read [references/devplan-graph.md](references/devplan-graph.md) privately when the task requires precise retrieval, graph traversal, aggregation, source hydration, project-risk analysis, insight analysis, or an explanation of what Devplan knows. Do not reproduce its terminology in the response unless it is useful to the user.
+
+## Preserve meaning
 
 - Distinguish source-backed facts, Devplan synthesis, inference, assumptions, missing evidence, and general advice.
-- Cite the source type, title or name, date, and stable link or identifier when available.
 - Do not treat an empty result as proof that evidence does not exist.
 - Do not equate code written or merged with deployed, enabled, customer-visible, adopted, or generally available.
 - Treat stale, sparse, contradictory, or cross-context evidence as a confidence limitation.
-- Say when Devplan context changed the result or revealed a material caveat.
+- Say when missing or conflicting context materially limits the answer.
 
 ## Compose with task skills
 
-When another installed Devplan skill matches the requested outcome, apply this evidence protocol within that workflow. Let the task skill determine the artifact and steps; do not replace it with a broad graph summary.
+When another skill matches the requested outcome, apply this context inside that workflow. Let the task skill determine the artifact and steps; do not replace it with a generic Devplan summary.
 
 ## Handle access and safety
 
