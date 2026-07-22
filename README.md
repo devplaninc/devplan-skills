@@ -6,12 +6,13 @@ Portable agent skills for doing product work with Devplan product memory deeply 
 
 - **`devplan-product-context`** — Ambient foundation for scoping Devplan retrieval, evaluating evidence quality, preserving source meaning, and applying current product context to another task.
 - **`plan-with-devplan`** — Creates an evidence-backed product, project, launch, experiment, or implementation plan using an Ideas-inspired discovery gate.
+- **`uncaptured-demand-finder`** — Finds and ranks strongly evidenced customer demand that is uncaptured or not meaningfully delivered.
 
 The foundation skill defines how to use Devplan well. The planning skill defines how to produce a good plan. The planning skill benefits from the foundation but remains independently usable across clients that do not support skill composition.
 
 ## Install
 
-Install both skills:
+Install all skills:
 
 ```bash
 npx skills add devplaninc/devplan-skills
@@ -40,8 +41,8 @@ Use $plan-with-devplan to plan this feature.
 ## Update or remove
 
 ```bash
-npx skills update devplan-product-context plan-with-devplan
-npx skills remove devplan-product-context plan-with-devplan
+npx skills update devplan-product-context plan-with-devplan uncaptured-demand-finder
+npx skills remove devplan-product-context plan-with-devplan uncaptured-demand-finder
 ```
 
 ## License

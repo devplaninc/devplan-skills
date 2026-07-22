@@ -1,0 +1,13 @@
+interface:
+  display_name: "Uncaptured Demand Finder"
+  short_description: "Find strong demand without meaningful delivery"
+  default_prompt: "Use $uncaptured-demand-finder to find and rank materially unmet customer demand."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "devplan-remote"
+      description: "Devplan product memory. Setup: https://docs.devplan.com/mcp-integration"
+      transport: "streamable_http"
+      url: "https://app.devplan.com/api/v1/mcp"
+policy:
+  allow_implicit_invocation: true

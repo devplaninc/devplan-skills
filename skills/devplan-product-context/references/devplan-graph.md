@@ -1,6 +1,6 @@
 # Devplan MCP and product graph
 
-This reference describes the verified graph and MCP behavior as of July 16, 2026. Runtime tool descriptions and live schema take precedence if the product evolves.
+This reference describes the verified graph and MCP behavior as of July 22, 2026. Runtime tool descriptions and live schema take precedence if the product evolves.
 
 ## Keep implementation details internal
 
@@ -85,6 +85,13 @@ People also author and review Changes and Pull Requests, attend Meeting Notes, p
 4. Fetch external provider records when the claim depends on the underlying Slack message, meeting note, ticket, document, or pull request.
 5. Use Projects and product-catalog listings when the user wants an inventory rather than semantic matches.
 6. If the client exposes a knowledge agent, use broad synthesis only when several focused paths must be reconciled or the relevant entities are not known.
+
+For gap, absence, and status questions, run two distinct checks before concluding:
+
+1. **Capture path:** decisions, owners, Projects, Tickets, and feature-request Insights show whether the need entered a plan or delivery path.
+2. **Delivery path:** Changes and current Features show whether related behavior was built; inspect code, deployment, flags, or customer availability when the claim requires those stronger states.
+
+A missing Project, project link, or ticket does not mean that nothing shipped. Changes can create or update Features without a dedicated Project record. Conversely, a Change or implemented Feature does not by itself prove deployment, enablement, adoption, or availability to every customer.
 
 ## Query and interpretation rules
 

@@ -22,7 +22,7 @@ Use Devplan as an ambient context layer for the user's actual task. Consult it q
 2. Discover the available Devplan capabilities instead of assuming client-specific tool names.
 3. Scope the lookup by the relevant workspace, customer, project, product area, team, vertical, and time window. Do not blend similarly named but distinct contexts.
 4. Use the narrowest useful method: focused lookup first, relationship or aggregate analysis when needed, full records and underlying sources for detailed claims, and broad synthesis only when focused retrieval is insufficient.
-5. Follow the evidence far enough to connect the original need, captured or planned work, observed delivery, and what remains uncertain or at risk.
+5. Evaluate capture and delivery separately. Use decisions, owners, Projects, Tickets, and feature requests to assess whether work is captured or planned. Use Changes and current Features—and code or deployment evidence when availability matters—to assess whether the outcome was delivered. A missing Project or link does not prove that nothing shipped.
 6. Check dates, source coverage, relationship confidence, and whether recent activity may not be indexed yet.
 7. Reconcile Devplan context with the artifact being changed. Use local code as implementation truth and Devplan for cross-system context about intent, demand, decisions, and observed delivery.
 8. Continue the original task using only context that materially improves it.
