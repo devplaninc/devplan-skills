@@ -12,13 +12,15 @@ Apply the `devplan-product-context` foundation skill when available. Let it hand
 ## Recipe
 
 1. Use the requested time window, customer or segment, product area, and result count. Choose and briefly state reasonable defaults when needed.
-2. Group evidence that describes the same customer need, then name each demand at the smallest independently actionable outcome. Do not combine requirements that need different product or delivery decisions merely because they share a broader theme. Rank a concrete sub-demand separately when it independently clears the evidence threshold.
+2. Group evidence that describes the same customer need, then name each demand as a recognizable product capability or adoption blocker. Broad demand areas are valid when they share a coherent customer outcome and response path. Do not use labels that merely restate Devplan's overall product value proposition or would require most of the product to satisfy.
 3. Check whether each need has a relevant decision, owner, project, feature, ticket, active work, or completed delivery. Before demoting or excluding a strong candidate, check alternate wording and related evidence and delivery records.
+   When a broad demand contains sub-outcomes with different capture or delivery states, preserve the broad demand but report those states separately. Do not call an outcome captured or planned unless it has a credible decision, owner, project, feature, ticket, or active delivery path.
 4. Include both in the ranking:
    - **uncaptured demand** — no credible path exists; and
    - **captured but undelivered demand** — a path exists, but strong demand persists and the customer outcome is not meaningfully available.
 5. Mark partial delivery when work addresses only part of the need. Exclude needs that are substantially delivered, explicitly declined, or intentionally out of scope.
 6. Rank by customer consequence, evidence strength, persistence, and how incomplete the response is. Do not let broad but diffuse repetition crowd out a concrete adoption or procurement blocker; rank priority separately from confidence. Use judgment, not a fabricated score.
+7. Before finalizing, compare the selected results with the strongest corroborated candidate that has no capture or delivery path. If that candidate does not rank, briefly explain why.
 
 For close calls about independent evidence or meaningful delivery, consult [references/demand-thresholds.md](references/demand-thresholds.md).
 
