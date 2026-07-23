@@ -1,16 +1,38 @@
-# Devplan Skills
+<h1 align="center">Devplan Skills</h1>
 
-**Give your AI agent the product context it is missing.**
+<p align="center">
+  <a href="https://devplan.com/book-demo/?utm_source=github&utm_medium=readme&utm_campaign=devplan-skills&utm_content=hero-graph">
+    <picture>
+      <source srcset="assets/readme/weaver-skills-hero.gif" type="image/gif" />
+      <img src="assets/readme/weaver-skills-hero.png" width="960" alt="Weaver turns product signals into a living knowledge graph" />
+    </picture>
+  </a>
+</p>
 
-Devplan Skills turn customer evidence, product decisions, planned work, code changes, and delivery risks into repeatable workflows for Codex, Claude Code, and other Agent Skills-compatible clients.
+<h2 align="center">Your coding agent can read the repository.<br />Devplan helps it understand why the work exists.</h2>
 
-Instead of asking an agent to plan, explain, estimate, or audit work from whatever happens to be in the current repository, these skills help it use the product context your team has already connected to Devplan.
+<p align="center">
+  20 ready-to-use skills connect Codex, Claude Code, and other coding agents to your living Devplan product graph—customer demand, decisions, planned work, code changes, delivery state, and risk.
+</p>
 
-[Learn about Devplan](https://devplan.com) · [Connect the Devplan MCP](https://docs.devplan.com/mcp-integration)
+> [!IMPORTANT]
+> Devplan Skills require a **Devplan workspace** and the **Devplan MCP connected to your coding agent**. The skills provide the workflows; Devplan provides the shared product context that makes their answers useful.
 
-## Start in a minute
+<p align="center">
+  <a href="https://devplan.com/book-demo/?utm_source=github&utm_medium=readme&utm_campaign=devplan-skills&utm_content=hero-demo"><img src="assets/readme/button-book-demo.svg" height="44" alt="Book a demo" /></a>
+  &nbsp;
+  <a href="https://docs.devplan.com/mcp-integration"><img src="assets/readme/button-connect-mcp.svg" height="44" alt="Connect the Devplan MCP" /></a>
+  &nbsp;
+  <a href="#connect-then-install"><img src="assets/readme/button-install-skills.svg" height="44" alt="Install the skills" /></a>
+</p>
 
-Install the complete pack:
+| New to Devplan? | Already using Devplan? |
+| --- | --- |
+| [Book a demo](https://devplan.com/book-demo/?utm_source=github&utm_medium=readme&utm_campaign=devplan-skills&utm_content=new-to-devplan) and see these skills work against a real product graph. | [Connect the Devplan MCP](https://docs.devplan.com/mcp-integration), then install the pack below. |
+
+## Connect, then install
+
+First, connect your coding agent to Devplan using the [MCP integration guide](https://docs.devplan.com/mcp-integration). Then install the complete pack:
 
 ```bash
 npx skills add devplaninc/devplan-skills
@@ -22,7 +44,7 @@ Or start with one skill:
 npx skills add devplaninc/devplan-skills --skill plan-with-devplan
 ```
 
-Then connect Devplan using the [MCP integration guide](https://docs.devplan.com/mcp-integration) and ask your agent naturally:
+Ask your agent naturally:
 
 ```text
 Plan this feature using the customer demand, related decisions, current work, and risks.
