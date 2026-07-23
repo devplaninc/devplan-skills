@@ -1,0 +1,13 @@
+interface:
+  display_name: "Product Answer Verifier"
+  short_description: "Verify product claims before sharing them"
+  default_prompt: "Use $product-answer-verifier to verify this customer-facing product claim and rewrite it safely."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "devplan-remote"
+      description: "Devplan product memory. Setup: https://docs.devplan.com/mcp-integration"
+      transport: "streamable_http"
+      url: "https://app.devplan.com/api/v1/mcp"
+policy:
+  allow_implicit_invocation: true
