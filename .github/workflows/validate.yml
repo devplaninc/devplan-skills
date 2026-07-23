@@ -28,54 +28,10 @@ jobs:
             "git+https://github.com/agentskills/agentskills.git#subdirectory=skills-ref" \
             PyYAML
 
-      - name: Validate Agent Skills format
+      - name: Validate skills and copied installation
+        run: ./tests/validate.sh
+
+      - name: Validate release test manifest
         run: |
-          for skill in skills/*; do
-            [ -d "$skill" ] || continue
-            skills-ref validate "$skill"
-          done
-
-      - name: Validate references and OpenAI metadata
-        run: |
-          python - <<'PY'
-          import re
-          from pathlib import Path
-          import yaml
-
-          failures = []
-          for skill in sorted(Path("skills").iterdir()):
-              if not skill.is_dir():
-                  continue
-
-              skill_file = skill / "SKILL.md"
-              body = skill_file.read_text()
-              for target in re.findall(r"\[[^]]+\]\(([^)]+)\)", body):
-                  if target.startswith(("http://", "https://", "#")):
-                      continue
-                  relative = target.split("#", 1)[0]
-                  if relative and not (skill / relative).exists():
-                      failures.append(f"{skill_file}: missing reference {target}")
-
-              metadata_file = skill / "agents" / "openai.yaml"
-              metadata = yaml.safe_load(metadata_file.read_text())
-              default_prompt = metadata.get("interface", {}).get("default_prompt", "")
-              if f"${skill.name}" not in default_prompt:
-                  failures.append(f"{metadata_file}: default_prompt must mention ${skill.name}")
-
-          if failures:
-              raise SystemExit("\n".join(failures))
-          PY
-
-      - name: Verify skills CLI discovery
-        env:
-          DISABLE_TELEMETRY: "1"
-        run: npx -y skills add . --list
-
-      - name: Smoke-test Codex and Claude Code installation
-        env:
-          DISABLE_TELEMETRY: "1"
-        run: |
-          test_dir="$(mktemp -d)"
-          cd "$test_dir"
-          npx -y skills add "$GITHUB_WORKSPACE" --skill '*' \
-            --agent codex --agent claude-code --yes --copy
+          python -m json.tool tests/release/cases.json >/dev/null
+          python tests/release/run.py --help >/dev/null

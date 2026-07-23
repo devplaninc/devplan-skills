@@ -1,66 +1,146 @@
 # Devplan Skills
 
-Portable agent skills for doing product work with Devplan product memory deeply embedded in the workflow.
+**Give your AI agent the product context it is missing.**
 
-## Initial skills
+Devplan Skills turn customer evidence, product decisions, planned work, code changes, and delivery risks into repeatable workflows for Codex, Claude Code, and other Agent Skills-compatible clients.
 
-- **`devplan-product-context`** — Ambient foundation for scoping Devplan retrieval, evaluating evidence quality, preserving source meaning, and applying current product context to another task.
-- **`plan-with-devplan`** — Creates an evidence-backed product, project, launch, or experiment plan using an Ideas-inspired discovery gate.
-- **`uncaptured-demand-finder`** — Finds and ranks strongly evidenced customer demand that is uncaptured or not meaningfully delivered.
-- **`customer-release-brief`** — Connects verified customer-relevant releases to prior demand, recommends audiences, and drafts review-ready updates.
-- **`customer-context-brief`** — Summarizes one customer's current needs, concerns, follow-ups, and safely shareable product updates.
-- **`backlog-reality-groomer`** — Reconciles named backlog items with current project, delivery, risk, and code evidence.
-- **`product-answer-verifier`** — Verifies customer-facing product claims and rewrites them into the strongest wording supported today.
-- **`canonical-truth-conflict-resolver`** — Reconciles consequential conflicts across product, project, risk, and delivery records.
-- **`plan-to-delivery-drift-auditor`** — Audits whether delivered work still matches its original promise and acceptance criteria.
-- **`customer-evidence-synthesis`** — Synthesizes recurring customer-requested capabilities, workflows, and adoption blockers.
-- **`explain-with-devplan`** — Explains current product behavior and traces why it exists back to demand and decisions.
-- **`commitment-and-staleness-watch`** — Finds important commitments that went quiet, slipped, remain unfinished, or became blocked.
-- **`overlapping-workstream-detector`** — Finds materially overlapping projects and recommends clearer boundaries or consolidation.
-- **`technical-plan-with-devplan`** — Owns architecture- and code-centered technical implementation planning.
-- **`brief-with-devplan`** — Produces a current evidence-backed brief for a project, review, meeting, or launch discussion.
-- **`innovate-with-devplan`** — Proposes one high-impact feasible product addition that does not duplicate existing work.
-- **`delivery-without-demand-detector`** — Finds substantial product investment with weak demand or decision evidence.
-- **`engineering-performance-brief`** — Assesses engineering throughput and delivery health without overstating DORA coverage.
-- **`estimate-with-devplan`** — Estimates remaining effort and elapsed time from scope, comparables, capacity, and complexity.
+Instead of asking an agent to plan, explain, estimate, or audit work from whatever happens to be in the current repository, these skills help it use the product context your team has already connected to Devplan.
 
-The foundation skill defines how to use Devplan well. The planning skill defines how to produce a good plan. The planning skill benefits from the foundation but remains independently usable across clients that do not support skill composition.
+[Learn about Devplan](https://devplan.com) · [Connect the Devplan MCP](https://docs.devplan.com/mcp-integration)
 
-## Install
+## Start in a minute
 
-Install all skills:
+Install the complete pack:
 
 ```bash
 npx skills add devplaninc/devplan-skills
 ```
 
-Or install one skill:
+Or start with one skill:
 
 ```bash
 npx skills add devplaninc/devplan-skills --skill plan-with-devplan
 ```
 
-## Connect Devplan
-
-A configured and authenticated Devplan MCP connection is required to retrieve live product context. Follow the [Devplan MCP integration guide](https://docs.devplan.com/mcp-integration) for current Codex, Claude Code, and API-key setup instructions.
-
-The skills declare the Devplan MCP dependency for clients that support dependency metadata. Exact tool names vary by client, so the workflows discover available capabilities rather than hard-code one tool surface.
-
-## Use
+Then connect Devplan using the [MCP integration guide](https://docs.devplan.com/mcp-integration) and ask your agent naturally:
 
 ```text
-Use $plan-with-devplan to plan this feature.
+Plan this feature using the customer demand, related decisions, current work, and risks.
 ```
 
-`devplan-product-context` is designed for implicit invocation when product context could materially improve another task. It can also be invoked explicitly.
+```text
+Which important customer needs are still uncaptured or materially undelivered?
+```
+
+```text
+Can we safely tell this customer that the feature is available today?
+```
+
+The skills can be invoked explicitly, and compatible clients can select them automatically when the request matches.
+
+## What changes with Devplan
+
+Without shared product context, an agent can see the prompt and the files in front of it. With Devplan, it can also connect the task to:
+
+- what customers actually asked for;
+- the decisions and assumptions that shaped the work;
+- related projects, owners, acceptance criteria, and risks;
+- code and delivery evidence;
+- what remains uncertain, incomplete, or unsafe to claim.
+
+```mermaid
+flowchart LR
+    A["Customer evidence"] --> D["Devplan product context"]
+    B["Decisions and plans"] --> D
+    C["Code, delivery, and risk"] --> D
+    D --> E["Devplan Skill"]
+    E --> F["Plan, brief, estimate, or audit"]
+```
+
+`devplan-product-context` provides that ambient context. The other skills turn it into a specific result: a plan, brief, estimate, customer update, demand analysis, or delivery audit.
+
+## Skills
+
+### Use Devplan context everywhere
+
+| Skill | What it helps with |
+| --- | --- |
+| [`devplan-product-context`](skills/devplan-product-context/) | Quietly grounds product, customer, planning, coding, and review work in current Devplan context. |
+
+### Plan and shape work
+
+| Skill | What it helps with |
+| --- | --- |
+| [`plan-with-devplan`](skills/plan-with-devplan/) | Creates an evidence-backed product, project, launch, or experiment plan. |
+| [`technical-plan-with-devplan`](skills/technical-plan-with-devplan/) | Creates an architecture- and implementation-centered technical plan. |
+| [`estimate-with-devplan`](skills/estimate-with-devplan/) | Estimates remaining effort and elapsed time from scope, comparables, capacity, and complexity. |
+| [`innovate-with-devplan`](skills/innovate-with-devplan/) | Selects one high-impact, feasible, non-duplicative product addition. |
+| [`brief-with-devplan`](skills/brief-with-devplan/) | Produces a current brief for a project, review, meeting, or launch discussion. |
+
+### Understand customers and demand
+
+| Skill | What it helps with |
+| --- | --- |
+| [`uncaptured-demand-finder`](skills/uncaptured-demand-finder/) | Finds strong customer demand that is uncaptured or still materially undelivered. |
+| [`customer-evidence-synthesis`](skills/customer-evidence-synthesis/) | Synthesizes recurring requested capabilities, workflows, and adoption blockers. |
+| [`customer-context-brief`](skills/customer-context-brief/) | Summarizes one customer's needs, concerns, follow-ups, and safe product updates. |
+| [`customer-release-brief`](skills/customer-release-brief/) | Connects verified releases to prior demand and drafts review-ready customer updates. |
+| [`product-answer-verifier`](skills/product-answer-verifier/) | Verifies a customer-facing product claim and rewrites it into safe wording. |
+
+### Reconcile plans with delivery reality
+
+| Skill | What it helps with |
+| --- | --- |
+| [`backlog-reality-groomer`](skills/backlog-reality-groomer/) | Reconciles backlog items with current product and implementation evidence. |
+| [`canonical-truth-conflict-resolver`](skills/canonical-truth-conflict-resolver/) | Resolves consequential conflicts across product and delivery records. |
+| [`plan-to-delivery-drift-auditor`](skills/plan-to-delivery-drift-auditor/) | Audits whether delivered work still matches its original promise. |
+| [`commitment-and-staleness-watch`](skills/commitment-and-staleness-watch/) | Finds commitments that went quiet, slipped, remain unfinished, or became blocked. |
+| [`overlapping-workstream-detector`](skills/overlapping-workstream-detector/) | Finds materially overlapping projects and recommends clearer boundaries. |
+| [`delivery-without-demand-detector`](skills/delivery-without-demand-detector/) | Finds substantial investment with weak demand or decision evidence. |
+| [`engineering-performance-brief`](skills/engineering-performance-brief/) | Assesses engineering throughput and delivery health without overstating metric coverage. |
+
+### Explain and extend
+
+| Skill | What it helps with |
+| --- | --- |
+| [`explain-with-devplan`](skills/explain-with-devplan/) | Explains how something works and traces why it exists. |
+| [`create-devplan-skill`](skills/create-devplan-skill/) | Turns a team's own repeatable product workflow into a small Devplan skill. |
+
+## Designed for trustworthy product work
+
+- **Evidence over confident guesses.** Important claims should trace back to readable sources.
+- **Delivery states stay distinct.** Planned, merged, deployed, enabled, and customer-visible do not mean the same thing.
+- **Plain language by default.** Users should not need to understand the product graph or MCP internals.
+- **Read-only unless requested.** The skills do not create work or send messages merely because an analysis recommends it.
+- **Honest fallbacks.** When Devplan is unavailable or evidence is incomplete, the result says so.
+
+## Compatibility
+
+The pack follows the [Agent Skills](https://agentskills.io) format. CI validates every skill and smoke-tests copied installation for Codex and Claude Code. Other compatible clients should be able to discover the same `SKILL.md` files, though behavior can vary by client.
+
+## Create a skill for your workflow
+
+After installing the pack, ask:
+
+```text
+Use $create-devplan-skill to turn this repeatable workflow into a Devplan skill: ...
+```
+
+The creator keeps the result intentionally small and reusable across your own product context.
 
 ## Update or remove
 
 ```bash
-npx skills update devplan-product-context plan-with-devplan uncaptured-demand-finder customer-release-brief customer-context-brief backlog-reality-groomer product-answer-verifier canonical-truth-conflict-resolver plan-to-delivery-drift-auditor customer-evidence-synthesis explain-with-devplan commitment-and-staleness-watch overlapping-workstream-detector technical-plan-with-devplan brief-with-devplan innovate-with-devplan delivery-without-demand-detector engineering-performance-brief estimate-with-devplan
-npx skills remove devplan-product-context plan-with-devplan uncaptured-demand-finder customer-release-brief customer-context-brief backlog-reality-groomer product-answer-verifier canonical-truth-conflict-resolver plan-to-delivery-drift-auditor customer-evidence-synthesis explain-with-devplan commitment-and-staleness-watch overlapping-workstream-detector technical-plan-with-devplan brief-with-devplan innovate-with-devplan delivery-without-demand-detector engineering-performance-brief estimate-with-devplan
+npx skills update
+npx skills remove
 ```
+
+## Help and feedback
+
+- [Devplan MCP setup](https://docs.devplan.com/mcp-integration)
+- [Repository issues](https://github.com/devplaninc/devplan-skills/issues)
+- [Devplan](https://devplan.com)
 
 ## License
 
-MIT
+[MIT](LICENSE)

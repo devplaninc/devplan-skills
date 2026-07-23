@@ -1,0 +1,13 @@
+interface:
+  display_name: "Create Devplan Skill"
+  short_description: "Create a concise, tested Devplan task skill"
+  default_prompt: "Use $create-devplan-skill to turn this workflow into a concise, tested Devplan skill."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "devplan-remote"
+      description: "Devplan product memory. Setup: https://docs.devplan.com/mcp-integration"
+      transport: "streamable_http"
+      url: "https://app.devplan.com/api/v1/mcp"
+policy:
+  allow_implicit_invocation: true

@@ -1,6 +1,6 @@
 ---
 name: customer-evidence-synthesis
-description: Synthesize customer feedback into recurring requested capabilities, workflows, and adoption blockers, then connect each to current capabilities, active work, and missing delivery paths. Use when asked what customers are consistently asking Devplan to do, how feedback relates to product goals, or which product implications are repeated versus isolated. Exclude one-customer briefs, release-first audience selection, and rankings limited to materially unmet demand.
+description: Synthesize customer feedback into recurring requested capabilities, workflows, and adoption blockers, then connect each to current capabilities, active work, and missing delivery paths. Use when asked what customers consistently want from the product, how feedback relates to product goals, or which product implications are repeated versus isolated. Exclude one-customer briefs, release-first audience selection, and rankings limited to materially unmet demand.
 ---
 
 # Customer Evidence Synthesis

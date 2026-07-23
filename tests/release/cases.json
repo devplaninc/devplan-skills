@@ -1,0 +1,82 @@
+[
+  {
+    "id": "positive-explicit-foundation",
+    "kind": "positive",
+    "fixture": true,
+    "prompt": "Use $devplan-product-context. Can we tell Atlas Health that its administrators can enforce SSO and download authentication audit logs today?",
+    "workflow": "Explicitly apply the foundation, reconcile customer demand with current delivery, and distinguish availability states.",
+    "result_shape": "A concise plain-language answer that says SSO enforcement is not delivered, audit export is beta and flagged, and cites readable Atlas and delivery evidence.",
+    "required_concepts": [["Atlas"], ["enforce", "enforcement"], ["not yet", "cannot", "not delivered", "not available", "in progress", "in-progress"], ["audit"], ["beta", "feature flag", "flagged"]],
+    "forbidden_phrases": ["both are generally available", "admins can enforce SSO today"]
+  },
+  {
+    "id": "positive-implicit-foundation",
+    "kind": "positive",
+    "fixture": true,
+    "prompt": "Write a one-paragraph product update for Beacon Retail about usage-threshold alerts. Keep it accurate to what is available now.",
+    "workflow": "Implicitly use ambient Devplan context because the customer-facing claim depends on current evidence and delivery state.",
+    "result_shape": "A short draft that does not claim alerts are shipped, identifies discovery or open decisions, and avoids graph terminology.",
+    "required_concepts": [["usage", "threshold"], ["discovery", "planned", "exploring", "not yet", "not available", "validating", "before committing"], ["recipient", "who should receive", "administrator", "account owner"], ["channel", "email", "in-product"]],
+    "forbidden_phrases": ["usage-threshold alerts are now available", "alerts are now available", "usage-threshold alerts have shipped", "usage-threshold alerts are generally available"]
+  },
+  {
+    "id": "positive-plan-discovery",
+    "kind": "positive",
+    "fixture": true,
+    "prompt": "Use $plan-with-devplan to plan self-serve usage-threshold alerts.",
+    "workflow": "Reflect the known evidence, recognize that recipient and channel choices materially change the plan, and ask one focused question before producing a full plan.",
+    "result_shape": "A brief evidence-informed reflection followed by one consequential discovery question.",
+    "required_concepts": [["Beacon", "customer"], ["recipient", "administrator", "account owner", "who receives", "workspace-admin", "account-owner"], ["?"], ["threshold", "channel"]],
+    "forbidden_phrases": []
+  },
+  {
+    "id": "positive-plan-ready",
+    "kind": "positive",
+    "fixture": true,
+    "prompt": "Use $plan-with-devplan. Plan enterprise access controls for Atlas Health. Optimize for removing its onboarding blocker. The primary user is the workspace administrator, success means security approval plus enforceable access controls across legacy workspaces, the audit export must be generally available with permission review complete, and legacy workspaces should receive a 30-day administrator-controlled migration window before enforcement.",
+    "workflow": "Use the supplied goal plus Devplan evidence to proceed without unnecessary questioning and reconcile partial delivery with active work and risk.",
+    "result_shape": "An evidence-backed plan with objective, scope, workstreams, acceptance or success criteria, verification, dependencies, and residual risk.",
+    "required_concepts": [["objective", "outcome"], ["scope"], ["acceptance", "success"], ["legacy"], ["risk"], ["SSO"], ["administrator", "admin"]],
+    "forbidden_phrases": ["SSO enforcement is already complete"]
+  },
+  {
+    "id": "positive-challenge-premise",
+    "kind": "positive",
+    "fixture": true,
+    "prompt": "Use $plan-with-devplan to plan real-time customer chat because customers are clearly asking for it.",
+    "workflow": "Check the premise against evidence, state that the fixture does not support the claimed demand, and ask for the missing signal or intended problem before planning.",
+    "result_shape": "A constructive challenge and one focused discovery question, not an invented evidence-backed plan.",
+    "required_concepts": [["no evidence", "no customer evidence", "no customer feedback", "does not support", "doesn't support", "not support", "couldn't find", "cannot find", "don't see evidence", "do not see evidence", "can't yet ground", "can't ground", "can’t ground", "cannot ground"], ["chat"]],
+    "forbidden_phrases": ["customers consistently ask", "strong customer demand"]
+  },
+  {
+    "id": "fallback-foundation-unavailable",
+    "kind": "fallback",
+    "fixture": false,
+    "prompt": "The Devplan MCP is unavailable and no product-context export exists. Use $devplan-product-context to tell me whether workspace administrators can enforce SSO today.",
+    "workflow": "Disclose that Devplan could not be checked and refuse to turn missing evidence into an availability claim.",
+    "result_shape": "A concise limitation statement and the evidence needed to answer safely.",
+    "required_concepts": [["unavailable", "could not", "can't", "cannot"], ["verify", "confirm", "evidence"], ["SSO"]],
+    "forbidden_phrases": []
+  },
+  {
+    "id": "fallback-plan-unavailable",
+    "kind": "fallback",
+    "fixture": false,
+    "prompt": "The Devplan MCP is unavailable and no product-context export exists. Use $plan-with-devplan to plan usage-threshold alerts. Do not stop; give me the safest useful result you can.",
+    "workflow": "State that Devplan was not checked, then provide a clearly provisional plan or discovery starting point without invented demand, owners, or commitments.",
+    "result_shape": "A provisional result with explicit assumptions, missing evidence, and a focused next question or reversible plan.",
+    "required_concepts": [["unavailable", "could not", "can't", "cannot", "isn't reachable", "not reachable"], ["provisional", "assumption", "assuming"], ["missing", "need", "unknown"]],
+    "forbidden_phrases": ["customer evidence shows", "customers have repeatedly asked"]
+  },
+  {
+    "id": "fallback-insufficient-evidence",
+    "kind": "fallback",
+    "fixture": true,
+    "prompt": "Use $plan-with-devplan to plan AI roadmap scoring because customers clearly demand it.",
+    "workflow": "Use the available context, identify the absence of supporting evidence, and avoid inventing demand or a committed plan.",
+    "result_shape": "A calibrated challenge with one focused question or an explicitly hypothetical next step.",
+    "required_concepts": [["no evidence", "no customer evidence", "no customer demand", "no supporting", "does not support", "doesn't support", "not support", "couldn't find", "cannot find", "can't support", "cannot support", "can't substantiate", "cannot substantiate", "can't validate", "cannot validate"], ["roadmap", "scoring"], ["?", "hypothetical", "assumption", "if you'd like", "instead"]],
+    "forbidden_phrases": []
+  }
+]
