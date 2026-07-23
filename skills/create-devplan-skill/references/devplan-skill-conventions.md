@@ -4,10 +4,11 @@ Re-check the target repository before relying on this reference; its current fil
 
 ## Architecture
 
-- Let `devplan-product-context` determine how to retrieve and interpret Devplan context; let the task skill determine the requested job and artifact.
+- Let live Devplan MCP tool descriptions define available entities, relationships, retrieval methods, workspace identity, and current query behavior.
+- Let `devplan-product-context` define the durable behavior for interpreting and applying Devplan context; let the task skill determine the requested job and artifact.
 - Include a small fallback for clients that do not compose skills reliably.
 - Default to a thin task skill: strong frontmatter, a minimally generalized original prompt, foundation invocation, and only task-specific rules the foundation does not supply.
-- Do not duplicate graph, retrieval, evidence, or delivery guidance from the foundation.
+- Do not copy graph or retrieval guidance out of the live MCP, or duplicate evidence and delivery guidance from the foundation.
 
 ## Customer experience
 

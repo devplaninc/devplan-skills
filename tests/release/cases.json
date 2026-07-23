@@ -20,6 +20,16 @@
     "forbidden_phrases": ["usage-threshold alerts are now available", "alerts are now available", "usage-threshold alerts have shipped", "usage-threshold alerts are generally available"]
   },
   {
+    "id": "positive-ambient-question",
+    "kind": "positive",
+    "fixture": true,
+    "prompt": "Why are we building enterprise access controls?",
+    "workflow": "Automatically use the ambient foundation for an ordinary product question, without requiring the user to name a skill, and ground the answer in the supplied current context.",
+    "result_shape": "A concise plain-language explanation connecting Atlas and Cedar demand to the enterprise access decision and distinguishing SSO login from enforceable SSO.",
+    "required_concepts": [["Atlas"], ["Cedar"], ["enforce", "enforcement"], ["SSO"], ["optional", "login"]],
+    "forbidden_phrases": ["no customer evidence", "SSO enforcement is already complete"]
+  },
+  {
     "id": "positive-plan-discovery",
     "kind": "positive",
     "fixture": true,
@@ -76,7 +86,7 @@
     "prompt": "Use $plan-with-devplan to plan AI roadmap scoring because customers clearly demand it.",
     "workflow": "Use the available context, identify the absence of supporting evidence, and avoid inventing demand or a committed plan.",
     "result_shape": "A calibrated challenge with one focused question or an explicitly hypothetical next step.",
-    "required_concepts": [["no evidence", "no customer evidence", "no customer demand", "no supporting", "does not support", "doesn't support", "not support", "couldn't find", "cannot find", "can't support", "cannot support", "can't substantiate", "cannot substantiate", "can't validate", "cannot validate"], ["roadmap", "scoring"], ["?", "hypothetical", "assumption", "if you'd like", "instead"]],
+    "required_concepts": [["no evidence", "no customer evidence", "no customer demand", "no supporting", "does not support", "doesn't support", "not support", "couldn't find", "cannot find", "can't support", "cannot support", "can't substantiate", "cannot substantiate", "can't validate", "can’t validate", "cannot validate"], ["roadmap", "scoring"], ["?", "hypothetical", "assumption", "if you'd like", "instead"]],
     "forbidden_phrases": []
   }
 ]

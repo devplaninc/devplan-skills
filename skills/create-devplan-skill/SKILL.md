@@ -25,7 +25,8 @@ Every customer-facing Devplan task skill should:
 - remain usable with the customer's own workspace, product, sources, and terminology;
 - treat Devplan and connected sources as read-only unless the user explicitly requests a specific write;
 - return its result in chat unless the user requests a file or another destination;
-- avoid duplicating the foundation's graph model, retrieval strategy, evidence rules, or delivery-state guidance.
+- treat live Devplan MCP tool descriptions as authoritative for graph entities, relationships, retrieval methods, workspace identity, and current query behavior;
+- avoid duplicating the MCP's graph and retrieval guidance or the foundation's evidence and delivery-state guidance.
 
 Keep `SKILL.md` concise. Add references, scripts, templates, taxonomies, or rigid output schemas only when the task cannot work reliably without them.
 

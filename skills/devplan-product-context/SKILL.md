@@ -19,21 +19,17 @@ Use Devplan as an ambient context layer for the user's actual task. Consult it q
 ## Consult Devplan effectively
 
 1. Identify what current product, customer, planning, delivery, or organizational context could materially affect the task.
-2. Discover the available Devplan capabilities instead of assuming client-specific tool names.
-3. Scope the lookup by the relevant workspace, customer, project, product area, team, vertical, and time window. Do not blend similarly named but distinct contexts.
-4. Use the narrowest useful method: focused lookup first, relationship or aggregate analysis when needed, full records and underlying sources for detailed claims, and broad synthesis only when focused retrieval is insufficient.
-5. Evaluate capture and delivery separately. Use decisions, owners, Projects, Tickets, and feature requests to assess whether work is captured or planned. Use Changes and current Features—and code or deployment evidence when availability matters—to assess whether the outcome was delivered. A missing Project or link does not prove that nothing shipped.
-6. Check dates, source coverage, relationship confidence, and whether recent activity may not be indexed yet.
-7. Reconcile Devplan context with the artifact being changed. Use local code as implementation truth and Devplan for cross-system context about intent, demand, decisions, and observed delivery.
-8. Continue the original task using only context that materially improves it.
-
-Read [references/devplan-graph.md](references/devplan-graph.md) privately when the task requires precise retrieval, graph traversal, aggregation, source hydration, project-risk analysis, insight analysis, or an explanation of what Devplan knows. Do not reproduce its terminology in the response unless it is useful to the user.
+2. Treat the live Devplan MCP tool descriptions as the source of truth for available entities, relationships, retrieval methods, workspace identity, and current query behavior. Discover those capabilities at runtime rather than relying on a copied schema or client-specific tool names.
+3. The MCP connection is already scoped to one workspace. Within that workspace, narrow retrieval by the relevant customer, project, product area, team, and time window. Do not blend similarly named but distinct contexts.
+4. Retrieve only the context material to the task. Prefer focused evidence over broad summaries, and inspect readable underlying sources when a consequential claim requires them.
+5. Reconcile Devplan context with the artifact being changed. Use local code as implementation truth and Devplan for cross-system context about intent, demand, decisions, and observed delivery.
+6. Continue the original task using only context that materially improves it.
 
 ## Preserve meaning
 
 - Distinguish source-backed facts, Devplan synthesis, inference, assumptions, missing evidence, and general advice.
 - Do not treat an empty result as proof that evidence does not exist.
-- Do not equate code written or merged with deployed, enabled, customer-visible, adopted, or generally available.
+- Keep planned, written, merged, deployed, enabled, customer-visible, adopted, and generally available states distinct.
 - Treat stale, sparse, contradictory, or cross-context evidence as a confidence limitation.
 - Say when missing or conflicting context materially limits the answer.
 

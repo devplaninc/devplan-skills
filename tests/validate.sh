@@ -24,6 +24,7 @@ for skill in skills/*; do
 done
 
 python3 tests/validate_metadata.py
+python3 tests/validate_foundation.py
 DISABLE_TELEMETRY=1 npx -y skills add . --list
 
 install_dir="$(mktemp -d -t devplan-skills-install.XXXXXX)"

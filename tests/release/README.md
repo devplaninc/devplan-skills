@@ -2,11 +2,12 @@
 
 This suite verifies the release-critical behavior of `devplan-product-context` and `plan-with-devplan` without using Devplan's internal workspace.
 
-It installs the current repository into a clean temporary project and runs five positive plus three negative or fallback cases against a fictional Devplan workspace export. The same cases run independently in Codex and Claude Code.
+It installs the current repository into a clean temporary project and runs six positive plus three negative or fallback cases against a fictional Devplan workspace export. The same cases run independently in Codex and Claude Code.
 
 ## What it covers
 
 - explicit and implicit foundation invocation;
+- ordinary product questions invoking the ambient foundation without naming a skill;
 - Ideas-style evidence-informed discovery;
 - evidence use and plain-language answers;
 - challenging unsupported premises;
