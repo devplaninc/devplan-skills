@@ -1,7 +1,7 @@
 interface:
   display_name: "Plan with Devplan"
-  short_description: "Ground plans in current Devplan evidence"
-  default_prompt: "Use $plan-with-devplan to create an evidence-backed plan for this work."
+  short_description: "Plan product, project, launch, or experiment work"
+  default_prompt: "Use $plan-with-devplan to create an evidence-backed product or project plan for this work."
 dependencies:
   tools:
     - type: "mcp"

@@ -1,0 +1,13 @@
+interface:
+  display_name: "Customer Evidence Synthesis"
+  short_description: "Synthesize recurring customer-requested capabilities"
+  default_prompt: "Use $customer-evidence-synthesis to summarize recurring requested capabilities, workflows, and adoption blockers."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "devplan-remote"
+      description: "Devplan product memory. Setup: https://docs.devplan.com/mcp-integration"
+      transport: "streamable_http"
+      url: "https://app.devplan.com/api/v1/mcp"
+policy:
+  allow_implicit_invocation: true

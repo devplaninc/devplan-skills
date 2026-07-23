@@ -1,0 +1,13 @@
+interface:
+  display_name: "Commitment and Staleness Watch"
+  short_description: "Find slipped, quiet, or blocked commitments"
+  default_prompt: "Use $commitment-and-staleness-watch to find important commitments that need attention."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "devplan-remote"
+      description: "Devplan product memory. Setup: https://docs.devplan.com/mcp-integration"
+      transport: "streamable_http"
+      url: "https://app.devplan.com/api/v1/mcp"
+policy:
+  allow_implicit_invocation: true

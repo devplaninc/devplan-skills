@@ -1,0 +1,13 @@
+interface:
+  display_name: "Engineering Performance Brief"
+  short_description: "Assess engineering throughput and delivery health"
+  default_prompt: "Use $engineering-performance-brief to evaluate engineering delivery performance for this period."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "devplan-remote"
+      description: "Devplan product memory. Setup: https://docs.devplan.com/mcp-integration"
+      transport: "streamable_http"
+      url: "https://app.devplan.com/api/v1/mcp"
+policy:
+  allow_implicit_invocation: true

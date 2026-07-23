@@ -1,0 +1,13 @@
+interface:
+  display_name: "Canonical Truth Conflict Resolver"
+  short_description: "Reconcile conflicting product and delivery records"
+  default_prompt: "Use $canonical-truth-conflict-resolver to reconcile the most consequential conflict in these product and delivery records."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "devplan-remote"
+      description: "Devplan product memory. Setup: https://docs.devplan.com/mcp-integration"
+      transport: "streamable_http"
+      url: "https://app.devplan.com/api/v1/mcp"
+policy:
+  allow_implicit_invocation: true

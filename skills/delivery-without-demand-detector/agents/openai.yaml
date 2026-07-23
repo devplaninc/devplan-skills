@@ -1,0 +1,13 @@
+interface:
+  display_name: "Delivery Without Demand Detector"
+  short_description: "Find material work with weak demand evidence"
+  default_prompt: "Use $delivery-without-demand-detector to find substantial work without visible demand or decision support."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "devplan-remote"
+      description: "Devplan product memory. Setup: https://docs.devplan.com/mcp-integration"
+      transport: "streamable_http"
+      url: "https://app.devplan.com/api/v1/mcp"
+policy:
+  allow_implicit_invocation: true

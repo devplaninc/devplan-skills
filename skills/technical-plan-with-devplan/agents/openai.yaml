@@ -1,0 +1,13 @@
+interface:
+  display_name: "Technical Plan with Devplan"
+  short_description: "Create a grounded technical implementation plan"
+  default_prompt: "Use $technical-plan-with-devplan to create a technical plan for this project."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "devplan-remote"
+      description: "Devplan product memory. Setup: https://docs.devplan.com/mcp-integration"
+      transport: "streamable_http"
+      url: "https://app.devplan.com/api/v1/mcp"
+policy:
+  allow_implicit_invocation: true

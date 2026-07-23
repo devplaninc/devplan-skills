@@ -1,0 +1,13 @@
+interface:
+  display_name: "Explain with Devplan"
+  short_description: "Explain product behavior and trace why it exists"
+  default_prompt: "Use $explain-with-devplan to explain how this works and trace why it was built."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "devplan-remote"
+      description: "Devplan product memory. Setup: https://docs.devplan.com/mcp-integration"
+      transport: "streamable_http"
+      url: "https://app.devplan.com/api/v1/mcp"
+policy:
+  allow_implicit_invocation: true

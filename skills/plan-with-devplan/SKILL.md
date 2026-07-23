@@ -1,6 +1,6 @@
 ---
 name: plan-with-devplan
-description: Create an evidence-backed product, project, launch, experiment, or implementation plan with Devplan. Use when asked to plan, scope, sequence, or define work whose problem, users, demand, decisions, delivery, success criteria, dependencies, or risks may span systems. Invoke before local implementation planning when repository context may not explain why the work matters.
+description: Create an evidence-backed product, project, launch, or experiment plan with Devplan. Use when asked to clarify a problem, define outcomes and scope, sequence workstreams, establish success criteria, or plan delivery whose demand, decisions, dependencies, or risks may span systems. Exclude technical implementation plans centered on architecture, components, data, APIs, migrations, testing, or observability; use technical-plan-with-devplan for those.
 ---
 
 # Plan with Devplan
@@ -29,7 +29,6 @@ Apply the `devplan-product-context` foundation skill when it is available. Use i
 1. Reconcile contradictory or stale context. Use local code as implementation truth and Devplan for cross-system context about intent, demand, decisions, and observed delivery. Do not silently choose one conflicting source.
 2. Choose the useful planning form rather than forcing one template:
    - product or project: outcomes, scope, workstreams, sequencing, ownership, and decisions;
-   - implementation: architecture-relevant context, changes, dependencies, verification, and rollout;
    - launch: audience, readiness, enablement, rollout, measurement, and rollback;
    - experiment: hypothesis, exposure, measurement, guardrails, and decision rule.
 3. Connect important plan elements to the evidence that shaped them. Use readable source names, dates, and links; do not expose internal object types, graph operations, or opaque IDs.
@@ -54,6 +53,8 @@ Use only the sections the task needs:
 Default to returning the plan in the conversation. Write or modify a repository artifact only when the user requests it or the task clearly specifies a destination. Preserve any requested template or planning format.
 
 Use prioritization methods such as RICE only when the user is deciding whether or when to pursue the work; do not make scoring a default planning requirement.
+
+When the requested artifact is primarily a technical implementation plan—architecture, components, data or API changes, migrations, testing, observability, or technical rollout—apply `technical-plan-with-devplan` instead. This skill may establish the product problem and intended outcome first, but should not duplicate the technical design.
 
 ## Safety
 

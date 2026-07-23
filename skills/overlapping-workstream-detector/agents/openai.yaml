@@ -1,0 +1,13 @@
+interface:
+  display_name: "Overlapping Workstream Detector"
+  short_description: "Find consequential overlap between workstreams"
+  default_prompt: "Use $overlapping-workstream-detector to find materially overlapping projects and recommend clearer boundaries."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "devplan-remote"
+      description: "Devplan product memory. Setup: https://docs.devplan.com/mcp-integration"
+      transport: "streamable_http"
+      url: "https://app.devplan.com/api/v1/mcp"
+policy:
+  allow_implicit_invocation: true
