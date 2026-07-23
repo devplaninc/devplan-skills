@@ -1,0 +1,13 @@
+interface:
+  display_name: "Backlog Reality Groomer"
+  short_description: "Reconcile backlog items with delivery reality"
+  default_prompt: "Use $backlog-reality-groomer to classify these backlog items against current delivery evidence."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "devplan-remote"
+      description: "Devplan product memory. Setup: https://docs.devplan.com/mcp-integration"
+      transport: "streamable_http"
+      url: "https://app.devplan.com/api/v1/mcp"
+policy:
+  allow_implicit_invocation: true

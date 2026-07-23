@@ -9,6 +9,7 @@ Portable agent skills for doing product work with Devplan product memory deeply 
 - **`uncaptured-demand-finder`** — Finds and ranks strongly evidenced customer demand that is uncaptured or not meaningfully delivered.
 - **`customer-release-brief`** — Connects verified customer-relevant releases to prior demand, recommends audiences, and drafts review-ready updates.
 - **`customer-context-brief`** — Summarizes one customer's current needs, concerns, follow-ups, and safely shareable product updates.
+- **`backlog-reality-groomer`** — Reconciles named backlog items with current project, delivery, risk, and code evidence.
 
 The foundation skill defines how to use Devplan well. The planning skill defines how to produce a good plan. The planning skill benefits from the foundation but remains independently usable across clients that do not support skill composition.
 
@@ -43,8 +44,8 @@ Use $plan-with-devplan to plan this feature.
 ## Update or remove
 
 ```bash
-npx skills update devplan-product-context plan-with-devplan uncaptured-demand-finder customer-release-brief customer-context-brief
-npx skills remove devplan-product-context plan-with-devplan uncaptured-demand-finder customer-release-brief customer-context-brief
+npx skills update devplan-product-context plan-with-devplan uncaptured-demand-finder customer-release-brief customer-context-brief backlog-reality-groomer
+npx skills remove devplan-product-context plan-with-devplan uncaptured-demand-finder customer-release-brief customer-context-brief backlog-reality-groomer
 ```
 
 ## License
