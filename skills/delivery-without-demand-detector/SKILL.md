@@ -7,8 +7,8 @@ description: Find substantial product or engineering initiatives with no visible
 
 Review substantial recent or active initiatives in the requested scope and find the strongest one with no visible customer demand or explicit product decision supporting the investment. Estimate its significance, search for adjacent rationale, and distinguish an unsupported product surface from useful underlying platform work when necessary.
 
-Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so and do not present the result as a complete Devplan analysis.
+Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so. Do not imply Devplan was checked.
 
 Return the result in chat unless the user explicitly requests a file or another destination.
 
-Treat Devplan and connected sources as read-only unless the user explicitly requests a specific write. Never cancel or change work merely because the analysis recommends it.
+Use Devplan and connected sources as read-only unless the user asks for a specific change. Do not cancel or change work without that request.

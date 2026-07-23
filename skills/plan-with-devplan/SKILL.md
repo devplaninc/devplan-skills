@@ -54,7 +54,7 @@ Default to returning the plan in the conversation. Write or modify a repository 
 
 Use prioritization methods such as RICE only when the user is deciding whether or when to pursue the work; do not make scoring a default planning requirement.
 
-When the requested artifact is primarily a technical implementation plan—architecture, components, data or API changes, migrations, testing, observability, or technical rollout—apply `technical-plan-with-devplan` instead. This skill may establish the product problem and intended outcome first, but should not duplicate the technical design.
+When the requested artifact is primarily a technical implementation plan - architecture, components, data or API changes, migrations, testing, observability, or technical rollout - apply `technical-plan-with-devplan` instead. This skill may establish the product problem and intended outcome first, but should not duplicate the technical design.
 
 ## Safety
 

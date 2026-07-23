@@ -11,7 +11,9 @@ This repository contains portable, customer-facing Agent Skills that help produc
 
 ## Skills
 
-Use `$create-devplan-skill` at `skills/create-devplan-skill/SKILL.md` for new skills and substantive revisions. Keep public skills thin, customer-generic, and free of private data or local assumptions. Treat live Devplan MCP tool descriptions as authoritative for graph capabilities and retrieval; let `devplan-product-context` own the durable behavior for interpreting and applying that context. Preserve unrelated working-tree changes.
+Use `$create-devplan-skill` at `skills/create-devplan-skill/SKILL.md` for new skills and substantive revisions. Keep public skills thin, customer-generic, and free of private data or local assumptions.
+
+Treat live Devplan MCP tool descriptions as authoritative for graph capabilities and retrieval. Let `devplan-product-context` own the durable behavior for interpreting and applying that context. Preserve unrelated working-tree changes.
 
 ## Documentation and brand
 

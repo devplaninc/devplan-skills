@@ -7,8 +7,8 @@ description: Propose the single highest-impact feasible product addition after e
 
 Propose the single highest-impact feasible new feature for the specified product area. Use the current product, codebase, roadmap, customer evidence, and existing work so the idea is specific and non-duplicative. Score the winner on leverage, surprise, feasibility, fit, defensibility, and compounding value, then briefly name the strongest runners-up.
 
-Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so and do not present the result as a complete Devplan analysis.
+Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so. Do not imply Devplan was checked.
 
 Return the result in chat unless the user explicitly requests a file or another destination.
 
-Treat Devplan and connected sources as read-only unless the user explicitly requests a specific write. Never create a project or begin implementation merely because the analysis recommends it.
+Use Devplan and connected sources as read-only unless the user asks for a specific change. Do not create a project or begin implementation without that request.

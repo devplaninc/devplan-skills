@@ -7,8 +7,8 @@ description: Verify a customer-facing product claim against current behavior, sh
 
 Verify the specified customer-facing claim against current product behavior, shipped changes, relevant projects and risks, and recent feedback. State whether the claim is safe, partially safe, or unsupported, explain the decisive evidence and limitations, and rewrite it into the strongest version that is safe to tell a customer today.
 
-Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so and do not present the result as a complete Devplan analysis.
+Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so. Do not imply Devplan was checked.
 
 Return the result in chat unless the user explicitly requests a file or another destination.
 
-Treat Devplan and connected sources as read-only unless the user explicitly requests a specific write. Never publish, send, or update product claims merely because the analysis recommends it.
+Use Devplan and connected sources as read-only unless the user asks for a specific change. Do not publish, send, or update product claims without that request.

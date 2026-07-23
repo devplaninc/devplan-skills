@@ -7,8 +7,8 @@ description: Create a focused current brief for a project review, planning sessi
 
 Create a current brief for the specified scope. Show what is done, in progress, blocked, recently changed, or awaiting a decision, with the evidence behind each important claim. End with the actions that need attention now.
 
-Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so and do not present the result as a complete Devplan analysis.
+Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so. Do not imply Devplan was checked.
 
 Return the result in chat unless the user explicitly requests a file or another destination.
 
-Treat Devplan and connected sources as read-only unless the user explicitly requests a specific write. Never update work or send the brief merely because the analysis recommends it.
+Use Devplan and connected sources as read-only unless the user asks for a specific change. Do not update work or send the brief without that request.

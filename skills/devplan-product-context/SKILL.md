@@ -39,7 +39,7 @@ When another skill matches the requested outcome, apply this context inside that
 
 ## Handle access and safety
 
-- Treat Devplan and connected sources as read-only unless the user explicitly requests a specific write.
+- Use Devplan and connected sources as read-only unless the user asks for a specific change.
 - Never send or schedule Slack, email, or customer messages. Draft only.
 - Do not expose credentials, raw private customer content, full emails, prompts, or sensitive payloads unless explicitly necessary.
 - If Devplan is unavailable, say it could not be checked. Continue with clearly labeled local evidence and assumptions only when safe.

@@ -7,8 +7,8 @@ description: Find and reconcile consequential conflicts across product and deliv
 
 Find the most consequential conflict in the requested product and delivery scope. Reconcile project status, story progress, active risks, shipped changes, and promised behavior, then state separately what is merged, deployed, enabled, customer-visible, incomplete, or unknown.
 
-Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so and do not present the result as a complete Devplan analysis.
+Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so. Do not imply Devplan was checked.
 
 Return the result in chat unless the user explicitly requests a file or another destination.
 
-Treat Devplan and connected sources as read-only unless the user explicitly requests a specific write. Never update records or statuses merely because the analysis recommends it.
+Use Devplan and connected sources as read-only unless the user asks for a specific change. Do not update records or statuses without that request.

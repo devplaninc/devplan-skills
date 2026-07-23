@@ -38,7 +38,7 @@ First, connect your coding agent to Devplan using the [MCP integration guide](ht
 >
 > It quietly adds current Devplan context to ordinary product and engineering questions. Install the remaining skills when you want a more structured recipe.
 
-**Just make my agent Devplan-aware — recommended starting point:**
+**Just make my agent Devplan-aware - recommended starting point:**
 
 ```bash
 npx skills add devplaninc/devplan-skills --skill devplan-product-context
@@ -166,7 +166,7 @@ flowchart LR
 - **Evidence over confident guesses.** Important claims should trace back to readable sources.
 - **Delivery states stay distinct.** Planned, merged, deployed, enabled, and customer-visible do not mean the same thing.
 - **Plain language by default.** Users should not need to understand the product graph or MCP internals.
-- **Read-only unless requested.** The skills do not create work or send messages merely because an analysis recommends it.
+- **Read-only unless requested.** The skills create work or send messages only when you ask.
 - **Honest fallbacks.** When Devplan is unavailable or evidence is incomplete, the result says so.
 
 ## Compatibility

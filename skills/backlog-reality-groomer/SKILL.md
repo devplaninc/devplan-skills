@@ -7,8 +7,8 @@ description: Reconcile named backlog items with current delivery reality and cla
 
 Reality-groom the specified backlog items. Classify each as still needed, delivered, partially delivered, superseded, duplicate, stale, or unclear. Support each classification with current project, change, risk, and code evidence.
 
-Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so and do not present the result as a complete Devplan analysis.
+Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so. Do not imply Devplan was checked.
 
 Return the result in chat unless the user explicitly requests a file or another destination.
 
-Treat Devplan and connected sources as read-only unless the user explicitly requests a specific write. Never update backlog items merely because the analysis recommends it.
+Use Devplan and connected sources as read-only unless the user asks for a specific change. Do not update backlog items without that request.

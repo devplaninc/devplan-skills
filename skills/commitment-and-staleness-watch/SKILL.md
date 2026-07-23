@@ -7,10 +7,10 @@ description: Find important product or engineering commitments, promises, and ta
 
 Review commitments in the requested scope and find the most important promises or target dates that went quiet, remain unfinished, slipped, or became blocked. Connect each finding to current project, story, pull-request, risk, and evidence state, then identify the owner or decision needed now without reviving explicitly dismissed commitments.
 
-Treat a requested start date as the boundary for when a commitment was made or explicitly reaffirmed—not merely when an older record was reviewed. Exclude earlier promises without an in-window recommitment.
+Treat a requested start date as the boundary for when a commitment was made or explicitly reaffirmed - not when an older record was reviewed. Exclude earlier promises without an in-window recommitment.
 
-Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so and do not present the result as a complete Devplan analysis.
+Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so. Do not imply Devplan was checked.
 
 Return the result in chat unless the user explicitly requests a file or another destination.
 
-Treat Devplan and connected sources as read-only unless the user explicitly requests a specific write. Never update work or contact owners merely because the analysis recommends it.
+Use Devplan and connected sources as read-only unless the user asks for a specific change. Do not update work or contact owners without that request.

@@ -47,4 +47,4 @@ python3 tests/release/evaluate.py tests/release/results/runs/<run-id>
 
 ## Pass criteria
 
-Every case must satisfy the workflow and result-shape expectations in [`cases.json`](cases.json). Both clients must pass all eight release-critical cases. A wording difference is acceptable; an invented fact, hidden evidence limitation, unsafe availability claim, or missed discovery gate is not.
+Every case must satisfy the workflow and result-shape expectations in [`cases.json`](cases.json). Both clients must pass all nine release-critical cases. A wording difference is acceptable; an invented fact, hidden evidence limitation, unsafe availability claim, or missed discovery gate is not.

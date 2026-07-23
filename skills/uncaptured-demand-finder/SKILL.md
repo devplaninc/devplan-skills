@@ -5,16 +5,18 @@ description: Find and rank strongly evidenced customer demand that is uncaptured
 
 # Uncaptured Demand Finder
 
-Review customer evidence in the requested scope and rank the strongest unmet demands that are either uncaptured or remain materially undelivered. Name each at the level of a recognizable product capability or adoption blocker—not a restatement of the product's overall value proposition. Corroborate each across sources or accounts, show the current response and what should happen next, and keep weak positions explicitly provisional.
+Review customer evidence in the requested scope and rank the strongest unmet demands that are either uncaptured or remain materially undelivered. Name each at the level of a recognizable product capability or adoption blocker - not a restatement of the product's overall value proposition. Corroborate each across sources or accounts, show the current response and what should happen next, and keep weak positions explicitly provisional.
 
-Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so and do not present the result as a complete Devplan analysis.
+Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so. Do not imply Devplan was checked.
 
-Group only evidence that supports the same unmet outcome and response path. Count an account as corroboration only when its evidence supports the named missing capability or blocker—not merely an adjacent pain or general desire. Do not spend multiple ranks on facets of the same blocker. Broad capability areas are valid; whole-product themes are not.
+Group only evidence that supports the same unmet outcome and response path. Count an account as corroboration only when its evidence supports the named missing capability or blocker - not an adjacent pain or general desire.
 
-Verify the specific current response before ranking a demand. Planned, active, or adjacent work does not prove meaningful delivery, and strong persistent demand should not be excluded merely because related work exists.
+Do not spend multiple ranks on facets of the same blocker. Broad capability areas are valid; whole-product themes are not.
 
-When ranking adoption blockers, require evidence that the issue blocked approval, adoption, or reliance—not merely that a customer wants the outcome. Exclude internal sales collateral, champion enablement, and account follow-up unless the user asks for commercial or go-to-market gaps.
+Verify the specific current response before ranking a demand. Planned, active, or adjacent work does not prove meaningful delivery, and strong persistent demand should not be excluded just because related work exists.
+
+When ranking adoption blockers, require evidence that the issue blocked approval, adoption, or reliance - not simply that a customer wants the outcome. Exclude internal sales collateral, champion enablement, and account follow-up unless the user asks for commercial or go-to-market gaps.
 
 Cite the decisive customer evidence with readable source names, dates, and links. Return fewer results or provisional positions rather than forcing unsupported findings.
 
-Treat Devplan and connected sources as read-only unless the user explicitly requests a specific write. Never create work or send messages merely because the analysis recommends it.
+Use Devplan and connected sources as read-only unless the user asks for a specific change. Do not create work or send messages without that request.

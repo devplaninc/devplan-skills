@@ -1,18 +1,18 @@
 # Ideas-style discovery gate
 
-Use this as a conversational readiness check, not a questionnaire. The goal is to understand the problem and intended value well enough to plan—not to collect every possible requirement.
+Use this as a conversational readiness check, not a questionnaire. The goal is to understand the problem and intended value well enough to plan - not to collect every possible requirement.
 
 ## Establish readiness
 
 Answer these areas from available evidence before asking the user:
 
-1. **Problem** — What is broken, missing, costly, or newly possible? What happens if nothing changes?
-2. **Users** — Who experiences it, how often, where in their workflow, and how do they handle it today?
-3. **Why now** — Which customer, market, operational, technical, or strategic signals make this timely?
-4. **Hypothesis and outcome** — What should change for the user or business, and why might this work cause it?
-5. **Success and failure** — What observable result should move? What early signal would show the hypothesis is wrong?
-6. **Uncertainty** — Which assumption must be true? Which uncertain journey point or qualitative feedback could change direction?
-7. **Boundaries** — What is already decided, constrained, explored, or out of scope? What is the smallest valuable version?
+1. **Problem** - What is broken, missing, costly, or newly possible? What happens if nothing changes?
+2. **Users** - Who experiences it, how often, where in their workflow, and how do they handle it today?
+3. **Why now** - Which customer, market, operational, technical, or strategic signals make this timely?
+4. **Hypothesis and outcome** - What should change for the user or business, and why might this work cause it?
+5. **Success and failure** - What observable result should move? What early signal would show the hypothesis is wrong?
+6. **Uncertainty** - Which assumption must be true? Which uncertain journey point or qualitative feedback could change direction?
+7. **Boundaries** - What is already decided, constrained, explored, or out of scope? What is the smallest valuable version?
 
 ## Recreate the Ideas-flow interaction
 
