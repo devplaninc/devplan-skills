@@ -34,15 +34,19 @@
 
 First, connect your coding agent to Devplan using the [MCP integration guide](https://docs.devplan.com/mcp-integration).
 
-**Recommended starting point — make your agent Devplan-aware:**
+> **Start with one skill: `devplan-product-context`.**
+>
+> It quietly adds current Devplan context to ordinary product and engineering questions. Install the remaining skills when you want a more structured recipe.
+
+**Just make my agent Devplan-aware — recommended starting point:**
 
 ```bash
 npx skills add devplaninc/devplan-skills --skill devplan-product-context
 ```
 
-`devplan-product-context` quietly adds current Devplan context to ordinary product and engineering questions. You do not need to name it explicitly when current product context would improve the answer.
+You do not need to name it explicitly when current product context would improve the answer.
 
-**Install all 19 specialized workflows too:**
+**Give me all 19 specialized workflows too:**
 
 ```bash
 npx skills add devplaninc/devplan-skills
@@ -86,27 +90,6 @@ The skills can be invoked explicitly, and compatible clients can select them aut
 - If no focused skill matches, ask normally. The foundation can still bring in relevant Devplan context.
 
 </details>
-
-## See it in action
-
-The skill supplies the workflow. Devplan supplies the connected evidence needed to distinguish demand, active work, delivered behavior, and residual risk.
-
-<p align="center">
-  <picture>
-    <source srcset="assets/readme/devplan-terminal-demo.gif" type="image/gif" />
-    <img src="assets/readme/devplan-terminal-demo.png" width="960" alt="A coding agent uses Devplan product context to build an evidence-backed enterprise SSO rollout plan" />
-  </picture>
-</p>
-
-<sub>Illustrative run using fictional demo-workspace data.</sub>
-
-## Pick your mission
-
-| | Start here | | Start here |
-| --- | --- | --- | --- |
-| 🧭 **Plan work** | [`plan-with-devplan`](skills/plan-with-devplan/) | 🔎 **Find unmet demand** | [`uncaptured-demand-finder`](skills/uncaptured-demand-finder/) |
-| ✅ **Verify a product claim** | [`product-answer-verifier`](skills/product-answer-verifier/) | 🚨 **Audit delivery drift** | [`plan-to-delivery-drift-auditor`](skills/plan-to-delivery-drift-auditor/) |
-| 👋 **Prepare a customer brief** | [`customer-context-brief`](skills/customer-context-brief/) | ✨ **Create your own workflow** | [`create-devplan-skill`](skills/create-devplan-skill/) |
 
 ## What changes with Devplan
 
