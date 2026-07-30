@@ -11,7 +11,7 @@ body = foundation.read_text()
 failures: list[str] = []
 
 required_foundation_text = [
-    "Automatically use Devplan as ambient product memory",
+    "Use this foundational Devplan skill",
     "live Devplan MCP tool descriptions as the source of truth",
     "The MCP connection is already scoped to one workspace",
     "planned, written, merged, deployed, enabled, customer-visible",
@@ -28,7 +28,7 @@ if "Scope the lookup by the relevant workspace" in body:
     failures.append("foundation must not imply that an agent selects the MCP workspace")
 
 foundation_install = "npx skills add devplaninc/devplan-skills --skill devplan-product-context"
-full_install = "npx skills add devplaninc/devplan-skills\n"
+full_install = "npx skills add devplaninc/devplan-skills --skill '*'"
 if foundation_install not in readme:
     failures.append("README must include foundation-only installation")
 elif full_install not in readme:

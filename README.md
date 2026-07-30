@@ -49,8 +49,10 @@ You do not need to name it explicitly when current product context would improve
 **Give me all 19 specialized workflows too:**
 
 ```bash
-npx skills add devplaninc/devplan-skills
+npx skills add devplaninc/devplan-skills --skill '*'
 ```
+
+This selects all 20 skills without making you choose them individually, then lets you confirm where to install them. Claude Code and Codex are both supported by the installer.
 
 Start with ordinary questions:
 
@@ -120,7 +122,7 @@ flowchart LR
 
 | Skill | What it helps with |
 | --- | --- |
-| [`devplan-product-context`](skills/devplan-product-context/) | Quietly grounds product, customer, planning, coding, and review work in current Devplan context. |
+| [`devplan-product-context`](skills/devplan-product-context/) | The foundational skill. Install it first to quietly ground product, customer, planning, coding, and review work in current Devplan context. |
 
 ### Plan and shape work
 
