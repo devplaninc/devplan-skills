@@ -1,0 +1,222 @@
+[
+  {
+    "skill": "devplan-product-context",
+    "should_trigger": [
+      "Why are we building enterprise access controls, and what current customer evidence should shape the answer?",
+      "Before I change this onboarding flow, what product decisions, customer requests, and active risks should I know about?"
+    ],
+    "should_not_trigger": [
+      "Rename this local variable so its purpose is clearer.",
+      "Format this Markdown table without changing its content."
+    ]
+  },
+  {
+    "skill": "plan-with-devplan",
+    "should_trigger": [
+      "Plan a self-serve usage alert experience using customer demand, current work, and unresolved decisions.",
+      "Turn this launch idea into an evidence-backed product plan with outcomes, scope, risks, and success criteria."
+    ],
+    "should_not_trigger": [
+      "Create a component-level migration plan for replacing REST endpoints with GraphQL, including schemas and rollout.",
+      "Tell me whether this existing project is currently blocked."
+    ]
+  },
+  {
+    "skill": "technical-plan-with-devplan",
+    "should_trigger": [
+      "Create an implementation-ready technical plan for enterprise access controls, including APIs, data changes, rollout, tests, and observability.",
+      "How should we build the remaining usage-alert work across the backend, UI, migrations, and deployment?"
+    ],
+    "should_not_trigger": [
+      "Help me decide whether usage alerts are the right product bet and who they serve.",
+      "Estimate how many engineering weeks remain for enterprise access controls."
+    ]
+  },
+  {
+    "skill": "estimate-with-devplan",
+    "should_trigger": [
+      "Estimate the remaining engineering effort and elapsed time for enterprise access controls using comparable work and current capacity.",
+      "Is the claim that usage alerts will take one week plausible given the remaining scope?"
+    ],
+    "should_not_trigger": [
+      "Write the technical implementation plan for usage alerts.",
+      "Summarize what has shipped for enterprise access controls."
+    ]
+  },
+  {
+    "skill": "innovate-with-devplan",
+    "should_trigger": [
+      "What is the single highest-impact feasible addition we should make to enterprise administration next?",
+      "Propose one non-duplicative product bet for usage governance after checking the roadmap, demand, and codebase."
+    ],
+    "should_not_trigger": [
+      "Rank these three already-approved roadmap items.",
+      "Find customer demand that has no delivery path."
+    ]
+  },
+  {
+    "skill": "brief-with-devplan",
+    "should_trigger": [
+      "Give me a current brief for the enterprise access project: done, active, blocked, changed, risky, and awaiting a decision.",
+      "Prepare a concise launch-review brief with the latest status and actions needing attention."
+    ],
+    "should_not_trigger": [
+      "Find promises made last month that have gone quiet or slipped.",
+      "Brief me only on Atlas Health's current needs and safe product updates."
+    ]
+  },
+  {
+    "skill": "uncaptured-demand-finder",
+    "should_trigger": [
+      "Which strongly evidenced customer needs remain uncaptured or materially undelivered?",
+      "Rank the top unmet adoption blockers that have no credible product response."
+    ],
+    "should_not_trigger": [
+      "Summarize all recurring customer feedback, including needs we already address.",
+      "Reality-groom these three named backlog stories."
+    ]
+  },
+  {
+    "skill": "customer-evidence-synthesis",
+    "should_trigger": [
+      "Synthesize recurring customer-requested capabilities, workflows, and adoption blockers since June.",
+      "What do customers consistently want, what do we already address, and what delivery paths are missing?"
+    ],
+    "should_not_trigger": [
+      "Rank only the top three materially unmet demands.",
+      "What does Atlas Health currently need from us?"
+    ]
+  },
+  {
+    "skill": "customer-context-brief",
+    "should_trigger": [
+      "What does Atlas Health currently need, what concerns remain open, and which updates are safe to share?",
+      "Prepare a current product-context brief for Beacon Retail before our follow-up."
+    ],
+    "should_not_trigger": [
+      "Summarize recurring needs across every customer.",
+      "Find which customers should hear about the audit-export release."
+    ]
+  },
+  {
+    "skill": "customer-release-brief",
+    "should_trigger": [
+      "What customer-relevant work became available this month, and who should hear about it?",
+      "Match recent releases to prior customer demand and draft careful updates for review."
+    ],
+    "should_not_trigger": [
+      "Write a generic internal engineering changelog from these commits.",
+      "Rewrite this predetermined email to Atlas without researching delivery or audience."
+    ]
+  },
+  {
+    "skill": "product-answer-verifier",
+    "should_trigger": [
+      "Can we safely tell Atlas Health that administrators can enforce SSO and export audit logs today?",
+      "Verify the claim that audit-log export is generally available to Atlas Health, then rewrite it into the strongest safe wording."
+    ],
+    "should_not_trigger": [
+      "Give me a broad current brief on Atlas Health.",
+      "Summarize every customer-relevant release from this month."
+    ]
+  },
+  {
+    "skill": "backlog-reality-groomer",
+    "should_trigger": [
+      "Reality-groom the SSO enforcement, audit export, and legacy migration backlog items against current delivery.",
+      "Classify these named stories as delivered, partial, stale, duplicate, superseded, or still needed."
+    ],
+    "should_not_trigger": [
+      "Prioritize the entire backlog by business value.",
+      "Find new customer demand that has not reached the backlog."
+    ]
+  },
+  {
+    "skill": "canonical-truth-conflict-resolver",
+    "should_trigger": [
+      "Project status says done while stories and risks say otherwise. Which record is trustworthy and what is actually available?",
+      "Find and reconcile the most consequential conflict across status, delivery, risk, and customer-visible behavior."
+    ],
+    "should_not_trigger": [
+      "Compare this known original plan with its delivered implementation.",
+      "Classify these named backlog items against current reality."
+    ]
+  },
+  {
+    "skill": "plan-to-delivery-drift-auditor",
+    "should_trigger": [
+      "Audit whether enterprise access delivery still matches the original promise and acceptance criteria.",
+      "What changed between the planned usage-alert scope and the implementation, and what residual risk remains?"
+    ],
+    "should_not_trigger": [
+      "Search broadly for any conflicting records without starting from a known plan.",
+      "Create a technical plan for future enterprise access work."
+    ]
+  },
+  {
+    "skill": "commitment-and-staleness-watch",
+    "should_trigger": [
+      "Which important product commitments or target dates went quiet, slipped, or remain unfinished?",
+      "Find overdue follow-through from recent customer and engineering discussions and name the decision needed now."
+    ],
+    "should_not_trigger": [
+      "Give me an ordinary current project status brief.",
+      "Revive commitments that were explicitly dismissed last quarter."
+    ]
+  },
+  {
+    "skill": "overlapping-workstream-detector",
+    "should_trigger": [
+      "Are separate teams solving the same enterprise-access problem twice, and should the workstreams be consolidated?",
+      "Find materially overlapping initiatives and recommend clearer boundaries or an umbrella relationship."
+    ],
+    "should_not_trigger": [
+      "Deduplicate two records for the exact same bug.",
+      "Review the intentional phases of one project."
+    ]
+  },
+  {
+    "skill": "delivery-without-demand-detector",
+    "should_trigger": [
+      "Which substantial recent initiative lacks visible customer demand or an explicit product decision?",
+      "Why does this major delivered product surface exist, and is its investment supported by evidence?"
+    ],
+    "should_not_trigger": [
+      "Find unmet customer demand with no delivery response.",
+      "Review routine dependency and security maintenance work."
+    ]
+  },
+  {
+    "skill": "engineering-performance-brief",
+    "should_trigger": [
+      "Evaluate engineering throughput, review time, merge trends, bottlenecks, and available DORA evidence this month.",
+      "Prepare an engineering delivery-health brief without overstating deployment or incident coverage."
+    ],
+    "should_not_trigger": [
+      "Estimate how long one unfinished feature will take.",
+      "Give me a general status brief for one product project."
+    ]
+  },
+  {
+    "skill": "explain-with-devplan",
+    "should_trigger": [
+      "Explain how enterprise access controls work today and trace why we built them.",
+      "What does the usage-alert workflow currently do, and which customer evidence and decisions created it?"
+    ],
+    "should_not_trigger": [
+      "Only tell me whether the project is blocked today.",
+      "Explain this generic function solely from the code shown."
+    ]
+  },
+  {
+    "skill": "create-devplan-skill",
+    "should_trigger": [
+      "Turn our repeatable customer release-review workflow into a reusable Devplan skill.",
+      "Create a concise skill that uses Devplan whenever we reality-check launch claims."
+    ],
+    "should_not_trigger": [
+      "Perform the customer release review now without creating a reusable workflow.",
+      "Fix a typo in an existing skill description."
+    ]
+  }
+]

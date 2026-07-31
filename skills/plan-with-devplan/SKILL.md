@@ -19,8 +19,8 @@ Apply the `devplan-product-context` foundation skill when it is available. Use i
    - related planned, active, or delivered work;
    - existing success criteria, constraints, dependencies, and risks.
 3. Use [references/discovery-gate.md](references/discovery-gate.md) to decide what remains genuinely unclear.
-4. Briefly reflect the current understanding, then ask one focused question whose answer could materially change the plan.
-5. Continue conversationally until the problem, user, intended outcome, boundaries, success signal, and largest uncertainty are sufficiently clear. Usually ask two to five questions; stop earlier when the evidence already answers them.
+4. When the user directly asks for a plan and the evidence is sufficient to create a useful, reversible version, produce a provisional plan in the current response. Put unresolved choices under assumptions or open decisions instead of withholding the requested artifact.
+5. Ask one focused question only when its answer would change the underlying problem, commitment, or strategic direction enough that presenting either plan would be misleading. Otherwise continue with the plan and make the consequential uncertainty explicit. If discovery is needed, usually ask two to five questions and stop earlier when the evidence already answers them.
 6. Challenge unsupported premises or premature feature solutions constructively. Explore the problem and value before detailed requirements.
 7. If the user asks to skip discovery, produce a provisional plan with consequential assumptions and missing evidence made explicit.
 
@@ -34,6 +34,7 @@ Apply the `devplan-product-context` foundation skill when it is available. Use i
 3. Connect important plan elements to the evidence that shaped them. Use readable source names, dates, and links; do not expose internal object types, graph operations, or opaque IDs.
 4. Label inference and assumptions. Do not invent demand, commitments, requirements, owners, dates, or certainty.
 5. Cover execution, verification, and what may remain uncertain or risky after delivery.
+6. A requested plan must include an explicit objective or intended outcome, bounded scope, acceptance or success criteria, and material dependencies or risks. Do not return only a discovery question when those elements can be grounded in available evidence.
 
 ## Present the result
 

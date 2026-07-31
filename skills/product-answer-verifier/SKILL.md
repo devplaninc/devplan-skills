@@ -1,6 +1,6 @@
 ---
 name: product-answer-verifier
-description: Verify a customer-facing product claim against current behavior, shipped changes, relevant projects, risks, and recent feedback, then rewrite it into the strongest safe wording. Use before answering a product-capability question or sharing a claim with a customer when delivery, availability, scope, or limitations may be uncertain. Exclude broad customer briefs, backlog grooming, and general release summaries.
+description: Verify a customer-facing product claim against current behavior, shipped changes, relevant projects, risks, and recent feedback, then rewrite it into the strongest safe wording. Use whenever a user asks whether a capability is available, shipped, supported, or safe to tell a customer, including claims phrased as questions. Exclude broad customer briefs, backlog grooming, and general release summaries.
 ---
 
 # Product Answer Verifier

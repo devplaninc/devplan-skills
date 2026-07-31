@@ -52,4 +52,6 @@ If readiness is incomplete:
 - create a provisional plan when assumptions can be explicit and safely reversed;
 - pause when different answers imply different problems, commitments, or strategic directions.
 
+When the user explicitly requests a plan, prefer the provisional-plan path whenever the evidence supports a useful objective, scope, success criteria, and risk statement. Treat a sequencing choice or unresolved dependency as an open decision inside the plan unless choosing incorrectly would create a materially different commitment.
+
 Before presenting the plan, briefly synthesize the agreed problem, user, outcome, and important constraint so the transition from discovery to planning feels continuous.

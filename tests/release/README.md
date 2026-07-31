@@ -2,6 +2,8 @@
 
 This suite verifies the release-critical behavior of `devplan-product-context` and `plan-with-devplan` without using Devplan's internal workspace.
 
+This is one layer of the release gate. `tests/trigger/` covers implicit selection for all 20 skills, `tests/evals/` compares every skill with a baseline, `tests/hosted/` covers the real npx/MCP path, and `tests/security/` checks distributed files and dependencies.
+
 It installs the current repository into a clean temporary project and runs six positive plus three negative or fallback cases against a fictional Devplan workspace export. The same cases run independently in Codex and Claude Code.
 
 ## What it covers

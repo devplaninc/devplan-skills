@@ -25,6 +25,10 @@ done
 
 python3 tests/validate_metadata.py
 python3 tests/validate_foundation.py
+python3 tests/security/scan.py
+python3 tests/trigger/validate.py
+python3 tests/evals/validate.py
+python3 tests/release/build_manifest.py --version 0.1.0 --check
 DISABLE_TELEMETRY=1 npx -y skills add . --list
 
 install_dir="$(mktemp -d -t devplan-skills-install.XXXXXX)"

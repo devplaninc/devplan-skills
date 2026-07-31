@@ -5,7 +5,7 @@ description: Estimate remaining engineering effort or elapsed delivery time usin
 
 # Estimate with Devplan
 
-Estimate the remaining effort for the specified work using comparable completed work, current velocity and capacity, dependencies, and codebase complexity. Give a range, confidence level, key assumptions, and the factors most likely to change the estimate. Distinguish engineering effort from elapsed calendar time and identify when available evidence cannot support capacity-adjusted precision.
+Estimate the remaining effort for the specified work using comparable completed work, current velocity and capacity, dependencies, and codebase complexity. Give a range, confidence level, a short explicitly labeled assumptions section, and the factors most likely to change the estimate. Distinguish engineering effort from elapsed calendar time and identify when available evidence cannot support capacity-adjusted precision.
 
 Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so. Do not imply Devplan was checked.
 

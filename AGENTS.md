@@ -33,6 +33,9 @@ For a release candidate, also run the fixture-backed suite in both supported cli
 
 ```bash
 ./tests/release/run.sh --client all
+python3 tests/trigger/run.py --client all --repeats 3
+python3 tests/evals/run.py --client all
+python3 tests/hosted/run.py --client all
 ```
 
-Work is complete when validation passes, the skill tree is discoverable and installable, relevant release cases pass, and the diff contains no private or unrelated material.
+Work is complete when validation passes, all 20 skills are discoverable and installable, relevant release and trigger cases pass, skill outputs do not regress against baseline, hosted checks have explicit evidence, and the diff contains no private or unrelated material. Harness existence and successful run evidence are separate states.

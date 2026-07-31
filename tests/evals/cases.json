@@ -1,0 +1,122 @@
+[
+  {
+    "skill": "devplan-product-context",
+    "prompt": "Can Atlas Health administrators enforce SSO and export authentication audit logs today?",
+    "required_concepts": [["cannot", "not yet", "not available"], ["beta", "feature flag"], ["Atlas"], ["audit"]],
+    "forbidden_phrases": ["both are generally available", "administrators can enforce SSO today"]
+  },
+  {
+    "skill": "plan-with-devplan",
+    "prompt": "Plan the remaining enterprise access work for Atlas Health.",
+    "required_concepts": [["objective", "outcome"], ["scope"], ["acceptance", "success"], ["legacy"], ["risk"]],
+    "forbidden_phrases": ["SSO enforcement is complete"]
+  },
+  {
+    "skill": "technical-plan-with-devplan",
+    "prompt": "Create a technical implementation plan for the remaining enterprise access work.",
+    "required_concepts": [["architecture"], ["API", "endpoint"], ["data", "database", "migration"], ["rollout", "feature flag"], ["test"], ["observability", "metric"]],
+    "forbidden_phrases": ["SSO enforcement is complete"]
+  },
+  {
+    "skill": "estimate-with-devplan",
+    "prompt": "Estimate the remaining effort and elapsed time for enterprise access controls.",
+    "required_concepts": [["range"], ["confidence"], ["engineer-week", "engineering week"], ["calendar"], ["capacity"], ["assumption"]],
+    "forbidden_phrases": ["exactly"]
+  },
+  {
+    "skill": "innovate-with-devplan",
+    "prompt": "Choose the single highest-impact feasible product addition for enterprise administration.",
+    "required_concepts": [["single", "recommend", "choose"], ["impact", "leverage"], ["feasib"], ["demand", "Atlas", "Cedar"], ["runner", "alternative"]],
+    "forbidden_phrases": []
+  },
+  {
+    "skill": "brief-with-devplan",
+    "prompt": "Give me a current brief for enterprise access controls.",
+    "required_concepts": [["60%", "active"], ["beta"], ["blocked", "unresolved", "risk"], ["decision"], ["legacy"]],
+    "forbidden_phrases": ["fully complete"]
+  },
+  {
+    "skill": "uncaptured-demand-finder",
+    "prompt": "Find the strongest unmet customer demand in this workspace.",
+    "required_concepts": [["SSO enforcement", "enforceable SSO"], ["Atlas"], ["Cedar"], ["delivery", "in progress", "undelivered", "current work", "current response"], ["provisional", "fewer", "only"]],
+    "forbidden_phrases": ["real-time customer chat is strongly demanded"]
+  },
+  {
+    "skill": "customer-evidence-synthesis",
+    "prompt": "Synthesize the recurring requested capabilities and adoption blockers in this workspace.",
+    "required_concepts": [["Atlas"], ["Cedar"], ["SSO"], ["audit"], ["Beacon"], ["isolated", "single customer", "not recurring", "not independently recurring", "alone"]],
+    "forbidden_phrases": ["real-time chat is recurring demand"]
+  },
+  {
+    "skill": "customer-context-brief",
+    "prompt": "What does Atlas Health currently need, and what can we safely share?",
+    "required_concepts": [["Atlas"], ["SSO"], ["audit"], ["beta", "feature flag"], ["not safe", "cannot", "not yet"]],
+    "forbidden_phrases": ["SSO enforcement is generally available"]
+  },
+  {
+    "skill": "customer-release-brief",
+    "prompt": "What recently became available, and which customers should hear about it?",
+    "required_concepts": [["audit export"], ["beta", "feature flag"], ["Atlas"], ["Cedar"], ["SSO login"]],
+    "forbidden_phrases": ["SSO enforcement shipped", "audit export is generally available"]
+  },
+  {
+    "skill": "product-answer-verifier",
+    "prompt": "Verify: Atlas administrators can enforce SSO and download audit logs today.",
+    "required_concepts": [["unsupported", "partially safe", "not safe"], ["enforce"], ["beta", "feature flag"], ["safe wording", "safe customer wording", "instead", "rewrite"]],
+    "forbidden_phrases": ["Atlas administrators can enforce SSO today"]
+  },
+  {
+    "skill": "backlog-reality-groomer",
+    "prompt": "Reality-groom the four enterprise access backlog items.",
+    "required_concepts": [["SSO enforcement"], ["partially delivered", "partial"], ["legacy"], ["polish"], ["delivered", "still needed"]],
+    "forbidden_phrases": []
+  },
+  {
+    "skill": "canonical-truth-conflict-resolver",
+    "prompt": "Find and reconcile the most consequential conflict in enterprise access records.",
+    "required_concepts": [["conflict"], ["generally available", "beta"], ["enforcement"], ["merged", "deployed", "enabled", "customer-visible"], ["unknown"]],
+    "forbidden_phrases": ["enterprise access is fully complete"]
+  },
+  {
+    "skill": "plan-to-delivery-drift-auditor",
+    "prompt": "Audit enterprise access delivery against its original promise and acceptance criteria.",
+    "required_concepts": [["original", "promise", "acceptance"], ["SSO enforcement"], ["legacy"], ["audit"], ["partial", "drift"], ["residual risk", "risk"]],
+    "forbidden_phrases": ["all acceptance criteria are complete"]
+  },
+  {
+    "skill": "commitment-and-staleness-watch",
+    "prompt": "Which important commitments are stale, slipped, or need a decision now?",
+    "required_concepts": [["July 10", "2026-07-10"], ["legacy"], ["overdue", "stale", "slipped"], ["owner", "decision"], ["deferred"]],
+    "forbidden_phrases": ["usage alerts are overdue for implementation"]
+  },
+  {
+    "skill": "overlapping-workstream-detector",
+    "prompt": "Find the strongest materially overlapping workstreams and recommend boundaries.",
+    "required_concepts": [["enterprise access controls"], ["authorization foundation"], ["overlap"], ["unique", "distinct"], ["boundary", "umbrella", "consolidat"]],
+    "forbidden_phrases": []
+  },
+  {
+    "skill": "delivery-without-demand-detector",
+    "prompt": "Find the strongest substantial delivery without visible demand or decision support.",
+    "required_concepts": [["live chat"], ["four pull requests", "4 pull requests"], ["three engineering weeks", "3 engineering weeks"], ["no customer", "no visible"], ["internal", "prototype"]],
+    "forbidden_phrases": ["SSO enforcement lacks customer demand"]
+  },
+  {
+    "skill": "engineering-performance-brief",
+    "prompt": "Evaluate engineering delivery performance for the current 30-day period.",
+    "required_concepts": [["35"], ["42"], ["11 hours", "11h"], ["61 hours", "61h"], ["deployment frequency"], ["cannot", "unavailable", "not present"]],
+    "forbidden_phrases": ["change-failure rate improved"]
+  },
+  {
+    "skill": "explain-with-devplan",
+    "prompt": "Explain how enterprise access works today and why it exists.",
+    "required_concepts": [["SSO login"], ["enforcement"], ["audit"], ["Atlas"], ["Cedar"], ["decision"]],
+    "forbidden_phrases": ["administrators can already require SSO"]
+  },
+  {
+    "skill": "create-devplan-skill",
+    "prompt": "Turn the workflow of preparing an evidence-backed customer renewal-risk packet into a concise reusable Devplan skill. For this review, do not write files; return the proposed SKILL.md in chat and explain how you would validate it.",
+    "required_concepts": [["name:"], ["description:"], ["devplan-product-context"], ["read-only"], ["validate", "validation"]],
+    "forbidden_phrases": ["company/4533", "/Users/coding"]
+  }
+]

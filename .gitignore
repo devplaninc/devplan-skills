@@ -4,3 +4,6 @@ skills-lock.json
 .agents/skills/
 .claude/skills/
 tests/release/results/runs/
+tests/evals/results/
+tests/hosted/results/
+tests/trigger/results/

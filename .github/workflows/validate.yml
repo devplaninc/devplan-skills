@@ -34,4 +34,11 @@ jobs:
       - name: Validate release test manifest
         run: |
           python -m json.tool tests/release/cases.json >/dev/null
+          python -m json.tool tests/trigger/cases.json >/dev/null
+          python -m json.tool tests/evals/cases.json >/dev/null
+          python -m json.tool release-manifest.json >/dev/null
           python tests/release/run.py --help >/dev/null
+          python tests/trigger/run.py --help >/dev/null
+          python tests/evals/run.py --help >/dev/null
+          python tests/hosted/run.py --help >/dev/null
+          python tests/release/preflight.py --help >/dev/null
