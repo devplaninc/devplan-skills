@@ -1,11 +1,13 @@
 ---
 name: brief-with-devplan
-description: Create a focused current brief for a project review, planning session, launch discussion, meeting, or stakeholder update using relevant history, status, people, risks, changes, evidence, and open decisions. Use when asked what is done, in progress, blocked, recently changed, at risk, or awaiting attention. Exclude one-customer product-context briefs and deep audits of one known conflict or plan.
+description: Create a recurring Product Pulse or focused current brief using relevant changes, status, risks, evidence, people, and open decisions. Use for daily or weekly product updates, project reviews, planning sessions, launch discussions, meetings, or stakeholder updates, including requests asking what changed, what is done, in progress, blocked, at risk, or awaiting attention. Exclude one-customer product-context briefs, customer-release audience analysis, and deep audits of one known conflict or plan.
 ---
 
-# Brief with Devplan
+# Product Pulse with Devplan
 
-Create a current brief for the specified scope. Show what is done, in progress, blocked, recently changed, or awaiting a decision, with the evidence behind each important claim. End with the actions that need attention now.
+Create a current Product Pulse for the requested product, project, or period. Lead with what changed, then show what is done, in progress, blocked, at risk, or awaiting a decision, with the evidence behind each important claim. End with the actions that need attention now.
+
+When the user requests another kind of current brief, adapt the same evidence-backed structure to that scope rather than forcing a recurring update format.
 
 Apply the `devplan-product-context` foundation skill when available. Let it handle retrieval, graph interpretation, evidence quality, and delivery-state checks. If it is unavailable, say so. Do not imply Devplan was checked.
 

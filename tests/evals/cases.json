@@ -31,7 +31,7 @@
   },
   {
     "skill": "brief-with-devplan",
-    "prompt": "Give me a current brief for enterprise access controls.",
+    "prompt": "Give me a Product Pulse for enterprise access controls: what changed, what is at risk, and what needs attention now.",
     "required_concepts": [["60%", "active"], ["beta"], ["blocked", "unresolved", "risk"], ["decision"], ["legacy"]],
     "forbidden_phrases": ["fully complete"]
   },

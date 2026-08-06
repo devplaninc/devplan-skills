@@ -1,7 +1,7 @@
 interface:
-  display_name: "Brief with Devplan"
-  short_description: "Create a current evidence-backed status brief"
-  default_prompt: "Use $brief-with-devplan to give me a current status brief for this project."
+  display_name: "Product Pulse with Devplan"
+  short_description: "See what changed, what is at risk, and what needs attention"
+  default_prompt: "Use $brief-with-devplan to give me a Product Pulse: what changed, what is at risk, and what needs attention now."
 dependencies:
   tools:
     - type: "mcp"

@@ -5,8 +5,8 @@
   "files": {
     "skills/backlog-reality-groomer/SKILL.md": "d7e10db08976f978f5963479b16e20d1b0091d5f4fb409664fa4a7d0432b9f0e",
     "skills/backlog-reality-groomer/agents/openai.yaml": "0b0325a6e45ccaa85c1e69a983d0ef0920bbe970a6aac6bd502ea5fc647e2d99",
-    "skills/brief-with-devplan/SKILL.md": "2a12361d79c1f6578b9f0524fabc4d3ec8ba4a2034c6e452a5c5409b50434365",
-    "skills/brief-with-devplan/agents/openai.yaml": "75cf0f508101df2e06121cb3fc88c5949e54cf6bc18d583f97ffd9cece5e4109",
+    "skills/brief-with-devplan/SKILL.md": "09cb301a8ec76133147fdcda8628e9205d55bbac5f051f86f2f9b75b6865f78f",
+    "skills/brief-with-devplan/agents/openai.yaml": "c0d7b945da4b26ec9a695957acff1a6130a3f74c043b7aa7a6379960eadac0d9",
     "skills/canonical-truth-conflict-resolver/SKILL.md": "06180cbaf7f26b3c7e60cfc56a195af0ce8d967216315c71a037b7e97c83f3fb",
     "skills/canonical-truth-conflict-resolver/agents/openai.yaml": "d28861d44947f783b6c4699090a7d624c328c7c64bd27cf04e183678cf20ebd3",
     "skills/commitment-and-staleness-watch/SKILL.md": "cef50af326e63a213939570631ecdf39995a0f253185b9b6f0eeb6ea8cc590e6",

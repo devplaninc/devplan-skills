@@ -57,6 +57,10 @@ This selects all 20 skills without making you choose them individually, then let
 Start with ordinary questions:
 
 ```text
+What changed across our product since yesterday, what is at risk, and what needs attention?
+```
+
+```text
 Why are we building this feature?
 ```
 
@@ -88,6 +92,7 @@ The skills can be invoked explicitly, and compatible clients can select them aut
 <summary><strong>Which skill should I use?</strong></summary>
 
 - For ordinary product and engineering questions, start with `devplan-product-context`; it is designed to activate automatically.
+- For a daily or weekly Product Pulse covering changes, risks, and actions needing attention, use `brief-with-devplan`.
 - For a repeatable recipe or a specific artifact, use one of the focused skills below.
 - If no focused skill matches, ask normally. The foundation can still bring in relevant Devplan context.
 
@@ -124,6 +129,12 @@ flowchart LR
 | --- | --- |
 | [`devplan-product-context`](skills/devplan-product-context/) | The foundational skill. Install it first to quietly ground product, customer, planning, coding, and review work in current Devplan context. |
 
+### See what changed and needs attention
+
+| Skill | What it helps with |
+| --- | --- |
+| [`brief-with-devplan`](skills/brief-with-devplan/) | Produces a Product Pulse: what changed, what is at risk, and what needs attention now. |
+
 ### Plan and shape work
 
 | Skill | What it helps with |
@@ -132,7 +143,6 @@ flowchart LR
 | [`technical-plan-with-devplan`](skills/technical-plan-with-devplan/) | Creates an architecture- and implementation-centered technical plan. |
 | [`estimate-with-devplan`](skills/estimate-with-devplan/) | Estimates remaining effort and elapsed time from scope, comparables, capacity, and complexity. |
 | [`innovate-with-devplan`](skills/innovate-with-devplan/) | Selects one high-impact, feasible, non-duplicative product addition. |
-| [`brief-with-devplan`](skills/brief-with-devplan/) | Produces a current brief for a project, review, meeting, or launch discussion. |
 
 ### Understand customers and demand
 
