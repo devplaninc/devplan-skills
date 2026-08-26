@@ -25,6 +25,21 @@ Use Devplan as an ambient context layer for the user's actual task. Consult it q
 5. Reconcile Devplan context with the artifact being changed. Use local code as implementation truth and Devplan for cross-system context about intent, demand, decisions, and observed delivery.
 6. Continue the original task using only context that materially improves it.
 
+## Bound the research
+
+- Plan one small evidence pass before retrieving. For focused work, target no more than four searches, two batch hydrations, and two underlying-source fetches. For broad cross-customer synthesis that must establish recurrence across several findings, allow up to six searches, three batch hydrations, and two underlying-source fetches. Exceed the applicable budget only when the user requests an exhaustive audit or consequential uncertainty requires it.
+- Combine related intents into query groups when the live tools support it. Shortlist first, then hydrate finalists in batches; do not search or fetch every candidate independently.
+- Reuse prior results and avoid equivalent searches, duplicate hydration, or repeated source fetches within the same task.
+- Stop retrieving when each material conclusion has enough direct evidence to answer safely. State a focused limitation instead of continuing broad searches to prove absence.
+- Exceed the default budget only to close a specific, material evidence gap. Do not expand retrieval merely to make an answer more comprehensive.
+
+## Keep the answer compact
+
+- Follow any user-specified format or length limit. Otherwise, use the smallest structure that answers the question, normally no more than five findings and two decisive citations per finding.
+- Prefer a compact table when several findings share the same fields. Do not repeat the same evidence in an introduction, finding, caveat, and summary.
+- Omit research narration, redundant conclusions, and generic caveats. Include only limitations that materially change confidence or interpretation.
+- Return fewer findings rather than padding the result with weak evidence or additional prose.
+
 ## Preserve meaning
 
 - Distinguish source-backed facts, Devplan synthesis, inference, assumptions, missing evidence, and general advice.

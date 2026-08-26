@@ -22,7 +22,7 @@
     "skills/customer-release-brief/agents/openai.yaml": "52cc489dfd95477a825c3bc24c32a094766598302773ac57e67e35ba12abdf21",
     "skills/delivery-without-demand-detector/SKILL.md": "a3d5f35515f7358231169c6a4d18634701202a6d7f654d99f16a7d1df1401efd",
     "skills/delivery-without-demand-detector/agents/openai.yaml": "6ebb3d9d1d99035462a6f069423b76419b81009d364eba82bac6ae6434297019",
-    "skills/devplan-product-context/SKILL.md": "8ba7dc1e998fd372b5e97e812e8b7a9fec7e04ed942d4e5596fc5e3b99e484de",
+    "skills/devplan-product-context/SKILL.md": "c8d8e0de6cee3ca36d50e13ac77a7a2b90bc23396212831c8eb399732c56d724",
     "skills/devplan-product-context/agents/openai.yaml": "aa9ebeab9e788725ceeec2ab43f7a1cb1a645e8b6e73006c8b2210328e6a9ea4",
     "skills/engineering-performance-brief/SKILL.md": "d506e4b7aad0d2266ba56c7f57917b32946ba5d4206c242f5a3a49a2fcb12ccc",
     "skills/engineering-performance-brief/agents/openai.yaml": "dda6005202a1eec76b07731dbd8347bb453724237f56295e705dc8c9e08d79bc",
