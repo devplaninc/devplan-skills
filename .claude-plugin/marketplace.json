@@ -1,0 +1,25 @@
+{
+  "name": "devplan-skills",
+  "owner": {
+    "name": "Devplan",
+    "url": "https://devplan.com"
+  },
+  "metadata": {
+    "description": "Devplan skills marketplace: ambient product context plus focused workflows for planning, customer evidence, delivery, and product decisions."
+  },
+  "plugins": [
+    {
+      "name": "devplan-skills",
+      "source": "./",
+      "description": "One ambient context skill, plus 19 focused workflows for planning, customer evidence, delivery, and product decisions.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Devplan",
+        "url": "https://devplan.com"
+      },
+      "repository": "https://github.com/devplaninc/devplan-skills",
+      "license": "MIT",
+      "tags": ["product-management", "planning", "devplan"]
+    }
+  ]
+}
